@@ -7,6 +7,12 @@ sell out early annoy employees.
 The project takes two raw exports, cleans them (ETL), stores them in a small database and shows the
 results in a web app.
 
+## Screenshots
+
+![Overview](overview.png)
+
+![Dishes](dishes.png)
+
 ## The problem
 
 - The meal plan comes from the ERP as a German-formatted CSV (`;` separator, `07.09.2026`, `1,60`).
