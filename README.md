@@ -28,6 +28,7 @@ results in a web app.
    (`canteen.db`). A SQL view `v_meal_kpi` holds the KPI logic.
 3. `app.py` is a Streamlit web app with filters (canteen, shift, period) and four tabs:
    Overview, Dishes, Data quality, KPI definitions.
+4. `mcp_server.py` offers the same KPIs as tools for AI assistants (see below).
 
 ## Cleaning steps (in `etl.py`)
 
@@ -55,6 +56,37 @@ In the example data the meal plan is almost the same on every weekday, but deman
 lower. About 35% of the planned Friday portions are not sold, compared with 7–10% from Monday to
 Wednesday. Friday alone accounts for roughly half of the cost of unsold portions. At the same time,
 about 19% of dish-shifts sell out. A weekday factor in the planning would address both.
+
+## MCP server (tool calling for AI assistants)
+
+`mcp_server.py` makes the canteen database available to AI assistants through the
+Model Context Protocol (MCP). An assistant such as Claude Desktop can then call tools instead of
+guessing numbers. The server only reads the database.
+
+| Tool | What it returns |
+|---|---|
+| `kpi_summary` | planned and sold portions, unsold %, cost of unsold portions, sell-out rate (optional canteen filter) |
+| `unsold_by_weekday` | unsold % and cost of unsold portions for Monday to Friday |
+| `top_unsold_dishes` | dishes with the highest cost of unsold portions (optional weekday filter) |
+| `data_quality_report` | what the ETL step found and fixed |
+
+Try it without an AI app: `python demo_client.py` starts the server, lists the tools and calls each one.
+
+To connect Claude Desktop, add this to its config file (Settings, Developer, Edit config) and
+adjust the paths:
+
+```json
+{
+  "mcpServers": {
+    "canteen-planning": {
+      "command": "C:\\path\\to\\canteen-planning\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\path\\to\\canteen-planning\\mcp_server.py"]
+    }
+  }
+}
+```
+
+Then ask: "On which weekday do we waste the most food, and how much does it cost?"
 
 ## Run it
 
