@@ -1,0 +1,1444 @@
+date,canteen,shift,dish,portions_sold,sold_out
+2026-09-07,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,144,1
+2026-09-07,Kantine Ost,Früh,Pizza Margherita,116,0
+2026-09-07,Kantine Ost,Früh,Kaesespaetzle,120,0
+2026-09-07,Kantine Ost,Früh,Gemüsecurry mit Reis,84,1
+2026-09-07,Kantine Ost,Spät,Linseneintopf,56,1
+2026-09-07,Kantine Ost,Spät,Pizza Margherita,115,1
+2026-09-07,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,114,0
+2026-09-07,Kantine Ost,Spät,Spaghetti Bolognese,138,0
+2026-09-07,Kantine Ost,Nacht,Pizza Margherita,40,0
+2026-09-07,Kantine Ost,Nacht,Linseneintopf,20,1
+2026-09-07,Kantine Ost,Nacht,Spaghetti Bolognese,49,0
+2026-09-07,Kantine Ost,Nacht,Currywurst mit Pommes,53,0
+2026-09-07,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,72,0
+2026-09-07,Kantine West,Früh,Currywurst mit Pommes,120,1
+2026-09-07,Kantine West,Früh,Pizza Margherita,98,1
+2026-09-07,Kantine West,Früh,Käsespätzle,95,0
+2026-09-07,Kantine West,Spät,Linseneintopf,45,0
+2026-09-07,Kantine West,Spät,Gemüsecurry mit Reis,70,0
+2026-09-07,Kantine West,Spät,Spaghetti Bolognese,116,0
+2026-09-07,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,114,1
+2026-09-07,Kantine West,Nacht,Käsespätzle,32,1
+2026-09-07,Kantine West,Nacht,Pizza Margherita,28,0
+2026-09-07,Kantine West,Nacht,Spaghetti Bolognese,38,0
+2026-09-07,Kantine West,Nacht,Currywurst mit Pommes,35,0
+2026-09-08,Kantine Ost,Früh,Lachsfilet mit Dillsoße,92,1
+2026-09-08,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,165,0
+2026-09-08,Kantine Ost,Früh,Käsespätzle,150,1
+2026-09-08,Kantine Ost,Früh,Linseneintopf,65,0
+2026-09-08,Kantine Ost,Spät,Lachsfilet mit Dillsoße,70,1
+2026-09-08,Kantine Ost,Spät,Käsespätzle,95,0
+2026-09-08,Kantine Ost,Spät,Currywurst mit Pommes,112,0
+2026-09-08,Kantine Ost,Spät,Spaghetti Bolognese,123,1
+2026-09-08,Kantine Ost,Nacht,Pizza Margherita,42,1
+2026-09-08,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,45,0
+2026-09-08,Kantine Ost,Nacht,Spaghetti Bolognese,48,1
+2026-09-08,Kantine Ost,Nacht,Gemüsecurry mit Reis,29,0
+2026-09-08,Kantine West,Früh,Spaghetti Bolognese,123,0
+2026-09-08,Kantine West,Früh,Linseneintopf,52,0
+2026-09-08,Kantine West,Früh,Pizza Margherita,107,0
+2026-09-08,Kantine West,Früh,Gemüsecurry mit Reis,76,0
+2026-09-08,Kantine West,Spät,Käsespätzle,93,0
+2026-09-08,Kantine West,Spät,Linseneintopf,48,0
+2026-09-08,Kantine West,Spät,Spaghetti Bolognese,105,0
+2026-09-08,Kantine West,Spät,Gemüsecurry mit Reis,78,1
+2026-09-08,Kantine West,Nacht,Currywurst mit Pommes,45,1
+2026-09-08,Kantine West,Nacht,Pizza Margherita,32,1
+2026-09-08,Kantine West,Nacht,Gemüsecurry mit Reis,24,0
+2026-09-08,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,37,1
+2026-09-09,Kantine Ost,Früh,Pizza Margherita,120,0
+2026-09-09,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,126,1
+2026-09-09,Kantine Ost,Früh,Lachsfilet mit Dillsoße,94,0
+2026-09-09,Kantine Ost,Früh,Gemüsecurry mit Reis,82,0
+2026-09-09,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,130,0
+2026-09-09,Kantine Ost,Spät,Lachsfilet mit Dillsoße,70,0
+2026-09-09,Kantine Ost,Spät,Pizza Margherita,91,0
+2026-09-09,Kantine Ost,Spät,Käsespätzle,117,0
+2026-09-09,Kantine Ost,Nacht,Käsespätzle,51,1
+2026-09-09,Kantine Ost,Nacht,Gemüsecurry mit Reis,37,0
+2026-09-09,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,43,0
+2026-09-09,Kantine Ost,Nacht,Linseneintopf,21,0
+2026-09-09,Kantine West,Früh,Hähnchengeschnetzeltes mit Reis,77,0
+2026-09-09,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,95,0
+2026-09-09,Kantine West,Früh,Currywurst mit Pommes,100,0
+2026-09-09,Kantine West,Früh,Gemüsecurry mit Reis,68,0
+2026-09-09,Kantine West,Spät,Currywurst mit Pommes,116,1
+2026-09-09,Kantine West,Spät,Käsespätzle,92,0
+2026-09-09,Kantine West,Spät,Linseneintopf,38,0
+2026-09-09,Kantine West,Spät,Spaghetti Bolognese,100,1
+2026-09-09,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,33,0
+2026-09-09,Kantine West,Nacht,Gemüsecurry mit Reis,29,0
+2026-09-09,Kantine West,Nacht,Pizza Margherita,41,0
+2026-09-09,Kantine West,Nacht,Lachsfilet mit Dillsoße,27,0
+2026-09-10,Kantine Ost,Früh,Currywurst mit Pommes,146,0
+2026-09-10,Kantine Ost,Früh,Pizza Margherita,87,0
+2026-09-10,Kantine Ost,Früh,Gemüsecurry mit Reis,62,0
+2026-09-10,Kantine Ost,Früh,Käsespätzle,106,0
+2026-09-10,Kantine Ost,Spät,Lachsfilet mit Dillsoße,67,0
+2026-09-10,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,74,0
+2026-09-10,Kantine Ost,Spät,Käsespätzle,97,0
+2026-09-10,Kantine Ost,Spät,Currywurst mit Pommes,106,0
+2026-09-10,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,25,0
+2026-09-10,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,33,0
+2026-09-10,Kantine Ost,Nacht,Pizza Margherita,34,0
+2026-09-10,Kantine Ost,Nacht,Käsespätzle,43,0
+2026-09-10,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,89,0
+2026-09-10,Kantine West,Früh,Gemüsecurry mit Reis,61,0
+2026-09-10,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,79,0
+2026-09-10,Kantine West,Früh,Käsespätzle,96,0
+2026-09-10,Kantine West,Spät,Linseneintopf,47,0
+2026-09-10,Kantine West,Spät,Gemüsecurry mit Reis,72,0
+2026-09-10,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,89,0
+2026-09-10,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,98,0
+2026-09-10,Kantine West,Nacht,Linseneintopf,17,0
+2026-09-10,Kantine West,Nacht,Käsespätzle,33,0
+2026-09-10,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,44,0
+2026-09-10,Kantine West,Nacht,Lachsfilet mit Dillsoße,27,0
+2026-09-11,Kantine Ost,Früh,Lachsfilet mit Dillsoße,54,0
+2026-09-11,Kantine Ost,Früh,Spaghetti Bolognese,106,0
+2026-09-11,Kantine Ost,Früh,Linseneintopf,52,0
+2026-09-11,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,85,0
+2026-09-11,Kantine Ost,Spät,Käsespätzle,64,0
+2026-09-11,Kantine Ost,Spät,Pizza Margherita,66,0
+2026-09-11,Kantine Ost,Spät,Currywurst mit Pommes,95,0
+2026-09-11,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,62,0
+2026-09-11,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,22,0
+2026-09-11,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,30,0
+2026-09-11,Kantine Ost,Nacht,Currywurst mit Pommes,36,0
+2026-09-11,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,18,0
+2026-09-11,Kantine West,Früh,Linseneintopf,42,0
+2026-09-11,Kantine West,Früh,Spaghetti Bolognese,102,0
+2026-09-11,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,71,0
+2026-09-11,Kantine West,Früh,Gemüsecurry mit Reis,62,0
+2026-09-11,Kantine West,Spät,Linseneintopf,34,0
+2026-09-11,Kantine West,Spät,Pizza Margherita,79,0
+2026-09-11,Kantine West,Spät,Lachsfilet mit Dillsoße,51,0
+2026-09-11,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,79,0
+2026-09-11,Kantine West,Nacht,Gemüsecurry mit Reis,16,0
+2026-09-11,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,23,0
+2026-09-11,Kantine West,Nacht,Käsespätzle,26,0
+2026-09-11,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,29,0
+2026-09-14,Kantine Ost,Früh,Käsespätzle,131,1
+2026-09-14,Kantine Ost,Früh,Lachsfilet mit Dillsoße,91,0
+2026-09-14,Kantine Ost,Früh,Gemüsecurry mit Reis,95,0
+2026-09-14,Kantine Ost,Früh,Wiener Schnitzel m. Kartoffelsalat,135,0
+2026-09-14,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,105,0
+2026-09-14,Kantine Ost,Spät,Pizza Margherita,104,0
+2026-09-14,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,118,0
+2026-09-14,Kantine Ost,Spät,Linseneintopf,53,0
+2026-09-14,Kantine Ost,Nacht,Linseneintopf,23,1
+2026-09-14,Kantine Ost,Nacht,Spaghetti Bolognese,50,0
+2026-09-14,Kantine Ost,Nacht,Hähnchengeschnetzeltes mit Reis,40,0
+2026-09-14,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,50,1
+2026-09-14,Kantine West,Früh,Gemüsecurry mit Reis,63,0
+2026-09-14,Kantine West,Früh,Spaghetti Bolognese,113,0
+2026-09-14,Kantine West,Früh,Linseneintopf,47,0
+2026-09-14,Kantine West,Früh,Currywurst mit Pommes,116,0
+2026-09-14,Kantine West,Spät,Currywurst mit Pommes,100,0
+2026-09-14,Kantine West,Spät,Pizza Margherita,94,1
+2026-09-14,Kantine West,Spät,Gemüsecurry mit Reis,54,0
+2026-09-14,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,78,0
+2026-09-14,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,25,0
+2026-09-14,Kantine West,Nacht,Pizza Margherita,26,0
+2026-09-14,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,35,1
+2026-09-14,Kantine West,Nacht,Currywurst mit Pommes,39,0
+2026-09-15,Kantine Ost,Früh,Lachsfilet mit Dillsoße,75,0
+2026-09-15,Kantine Ost,Früh,Pizza Margherita,110,0
+2026-09-15,Kantine Ost,Früh,Spaghetti bolognese,116,0
+2026-09-15,Kantine Ost,Früh,Currywurst mit Pommes,138,0
+2026-09-15,Kantine Ost,Spät,Currywurst mit Pommes,135,1
+2026-09-15,Kantine Ost,Spät,Pizza Margherita,99,0
+2026-09-15,Kantine Ost,Spät,Käsespätzle,115,1
+2026-09-15,Kantine Ost,Spät,Gemüsecurry mit Reis,71,1
+2026-09-15,Kantine Ost,Nacht,Käsespätzle,39,1
+2026-09-15,Kantine Ost,Nacht,Pizza Margherita,36,1
+2026-09-15,Kantine Ost,Nacht,Currywurst mit Pommes,55,1
+2026-09-15,Kantine Ost,Nacht,Hähnchengeschnetzeltes mit Reis,40,1
+2026-09-15,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,105,1
+2026-09-15,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,137,0
+2026-09-15,Kantine West,Früh,Lachsfilet mit Dillsoße,76,0
+2026-09-15,Kantine West,Früh,Linseneintopf,56,0
+2026-09-15,Kantine West,Spät,Gemüsecurry mit Reis,56,0
+2026-09-15,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,96,1
+2026-09-15,Kantine West,Spät,Spaghetti Bolognese,91,0
+2026-09-15,Kantine West,Spät,Pizza Margherita,77,0
+2026-09-15,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,27,0
+2026-09-15,Kantine West,Nacht,Pizza Margherita,33,1
+2026-09-15,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,32,0
+2026-09-15,Kantine West,Nacht,Spaghetti Bolognese,39,1
+2026-09-16,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,99,0
+2026-09-16,Kantine Ost,Früh,Käsespätzle,134,1
+2026-09-16,Kantine Ost,Früh,Pizza Margherita,121,0
+2026-09-16,Kantine Ost,Früh,Linseneintopf,64,0
+2026-09-16,Kantine Ost,Spät,Käsespätzle,84,0
+2026-09-16,Kantine Ost,Spät,Currywurst mit Pommes,127,1
+2026-09-16,Kantine Ost,Spät,Spaghetti Bolognese,121,1
+2026-09-16,Kantine Ost,Spät,Lachsfilet mit Dillsoße,59,0
+2026-09-16,Kantine Ost,Nacht,Pizza Margherita,32,0
+2026-09-16,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,36,1
+2026-09-16,Kantine Ost,Nacht,Currywurst mit Pommes,52,1
+2026-09-16,Kantine Ost,Nacht,Käsespätzle,38,0
+2026-09-16,Kantine West,Früh,Käsespätzle,93,0
+2026-09-16,Kantine West,Früh,Pizza Margherita,78,0
+2026-09-16,Kantine West,Früh,Gemüsecurry mit Reis,68,0
+2026-09-16,Kantine West,Früh,Spaghetti Bolognese,121,0
+2026-09-16,Kantine West,Spät,Spaghetti Bolognese,104,0
+2026-09-16,Kantine West,Spät,Käsespätzle,72,0
+2026-09-16,Kantine West,Spät,Gemüsecurry mit Reis,64,1
+2026-09-16,Kantine West,Spät,Pizza Margherita,76,0
+2026-09-16,Kantine West,Nacht,Currywurst mit Pommes,48,0
+2026-09-16,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,33,0
+2026-09-16,Kantine West,Nacht,Linseneintopf,17,0
+2026-09-16,Kantine West,Nacht,Gemüsecurry mit Reis,22,0
+2026-09-17,Kantine Ost,Früh,Käsespätzle,122,0
+2026-09-17,Kantine Ost,Früh,Currywurst mit Pommes,137,0
+2026-09-17,Kantine Ost,Früh,Linseneintopf,51,0
+2026-09-17,Kantine Ost,Früh,Gemüsecurry mit Reis,92,0
+2026-09-17,Kantine Ost,Spät,Lachsfilet mit Dillsoße,86,0
+2026-09-17,Kantine Ost,Spät,Gemüsecurry mit Reis,86,0
+2026-09-17,Kantine Ost,Spät,Linseneintopf,67,0
+2026-09-17,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,134,0
+2026-09-17,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,36,0
+2026-09-17,Kantine Ost,Nacht,Currywurst mit Pommes,45,0
+2026-09-17,Kantine Ost,Nacht,Gemüsecurry mit Reis,26,0
+2026-09-17,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,44,0
+2026-09-17,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,80,0
+2026-09-17,Kantine West,Früh,Gemüsecurry mit Reis,71,0
+2026-09-17,Kantine West,Früh,Lachsfilet mit Dillsoße,56,0
+2026-09-17,Kantine West,Früh,Currywurst mit Pommes,115,0
+2026-09-17,Kantine West,Spät,Pizza Margherita,99,0
+2026-09-17,Kantine West,Spät,Lachsfilet mit Dillsoße,74,0
+2026-09-17,Kantine West,Spät,Linseneintopf,61,0
+2026-09-17,Kantine West,Spät,Gemüsecurry mit Reis,76,0
+2026-09-17,Kantine West,Nacht,Gemüsecurry mit Reis,21,0
+2026-09-17,Kantine West,Nacht,Pizza Margherita,29,0
+2026-09-17,Kantine West,Nacht,Currywurst mit Pommes,45,0
+2026-09-17,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,27,0
+2026-09-18,Kantine Ost,Früh,Käsespätzle,69,0
+2026-09-18,Kantine Ost,Früh,Currywurst mit Pommes,86,0
+2026-09-18,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,73,0
+2026-09-18,Kantine Ost,Früh,Gemüsecurry mit Reis,57,0
+2026-09-18,Kantine Ost,Spät,Gemüsecurry mit Reis,46,0
+2026-09-18,Kantine Ost,Spät,Currywurst mit Pommes,79,0
+2026-09-18,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,81,0
+2026-09-18,Kantine Ost,Spät,Spaghetti Bolognese,70,0
+2026-09-18,Kantine Ost,Nacht,Gemüsecurry mit Reis,25,0
+2026-09-18,Kantine Ost,Nacht,Linseneintopf,18,0
+2026-09-18,Kantine Ost,Nacht,Spaghetti Bolognese,42,0
+2026-09-18,Kantine Ost,Nacht,Pizza Margherita,33,0
+2026-09-18,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,78,0
+2026-09-18,Kantine West,Früh,Spaghetti Bolognese,81,0
+2026-09-18,Kantine West,Früh,Linseneintopf,37,0
+2026-09-18,Kantine West,Früh,Gemüsecurry mit Reis,49,0
+2026-09-18,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,66,0
+2026-09-18,Kantine West,Spät,Lachsfilet mit Dillsoße,49,0
+2026-09-18,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,86,0
+2026-09-18,Kantine West,Spät,Gemüsecurry mit Reis,49,0
+2026-09-18,Kantine West,Nacht,Pizza Margherita,27,0
+2026-09-18,Kantine West,Nacht,Spaghetti Bolognese,29,0
+2026-09-18,Kantine West,Nacht,Lachsfilet mit Dillsoße,14,0
+2026-09-18,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,19,0
+2026-09-21,Kantine Ost,Früh,Currywurst mit Pommes,118,0
+2026-09-21,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,108,1
+2026-09-21,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,91,0
+2026-09-21,Kantine Ost,Früh,Spaghetti bolognese,120,0
+2026-09-21,Kantine Ost,Spät,Pizza Margherita,96,0
+2026-09-21,Kantine Ost,Spät,Spaghetti Bolognese,129,1
+2026-09-21,Kantine Ost,Spät,Käsespätzle,106,1
+2026-09-21,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,80,0
+2026-09-21,Kantine Ost,Nacht,Käsespätzle,39,0
+2026-09-21,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,47,1
+2026-09-21,Kantine Ost,Nacht,Linseneintopf,22,0
+2026-09-21,Kantine Ost,Nacht,Spaghetti Bolognese,48,0
+2026-09-21,Kantine West,Früh,Gemüsecurry mit Reis,73,1
+2026-09-21,Kantine West,Früh,Lachsfilet mit Dillsoße,70,0
+2026-09-21,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,110,0
+2026-09-21,Kantine West,Früh,Currywurst mit Pommes,139,0
+2026-09-21,Kantine West,Spät,Käsespätzle,78,1
+2026-09-21,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,73,1
+2026-09-21,Kantine West,Spät,Currywurst mit Pommes,104,0
+2026-09-21,Kantine West,Spät,Spaghetti Bolognese,80,0
+2026-09-21,Kantine West,Nacht,Pizza Margherita,34,0
+2026-09-21,Kantine West,Nacht,Gemüsecurry mit Reis,24,0
+2026-09-21,Kantine West,Nacht,Currywurst mit Pommes,56,1
+2026-09-21,Kantine West,Nacht,Linseneintopf,18,0
+2026-09-22,Kantine Ost,Früh,Käsespätzle,138,0
+2026-09-22,Kantine Ost,Früh,Linseneintopf,60,0
+2026-09-22,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,102,0
+2026-09-22,Kantine Ost,Früh,Spaghetti bolognese,131,0
+2026-09-22,Kantine Ost,Spät,Hähnchengeschnetzeltes mit Reis,83,0
+2026-09-22,Kantine Ost,Spät,currywurst mit pommes,145,1
+2026-09-22,Kantine Ost,Spät,Linseneintopf,54,0
+2026-09-22,Kantine Ost,Spät,Spaghetti bolognese,142,1
+2026-09-22,Kantine Ost,Nacht,Spaghetti bolognese,41,0
+2026-09-22,Kantine Ost,Nacht,Pizza Margherita,34,0
+2026-09-22,Kantine Ost,Nacht,Currywurst mit Pommes,50,0
+2026-09-22,Kantine Ost,Nacht,Gemüsecurry mit Reis,27,0
+2026-09-22,Kantine West,Früh,Spaghetti Bolognese,97,0
+2026-09-22,Kantine West,Früh,Currywurst mit Pommes,120,0
+2026-09-22,Kantine West,Früh,Linseneintopf,46,1
+2026-09-22,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,104,0
+2026-09-22,Kantine West,Spät,Currywurst mit Pommes,105,0
+2026-09-22,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,74,0
+2026-09-22,Kantine West,Spät,Spaghetti Bolognese,95,0
+2026-09-22,Kantine West,Spät,Pizza Margherita,73,1
+2026-09-22,Kantine West,Nacht,Pizza Margherita,34,1
+2026-09-22,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,36,0
+2026-09-22,Kantine West,Nacht,Spaghetti Bolognese,37,0
+2026-09-22,Kantine West,Nacht,Gemüsecurry mit Reis,23,0
+2026-09-23,Kantine Ost,Früh,Gemüsecurry mit Reis,92,0
+2026-09-23,Kantine Ost,Früh,Lachsfilet mit Dillsoße,98,0
+2026-09-23,Kantine Ost,Früh,Linseneintopf,75,1
+2026-09-23,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,168,1
+2026-09-23,Kantine Ost,Spät,Gemüsecurry mit Reis,78,0
+2026-09-23,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,103,0
+2026-09-23,Kantine Ost,Spät,Käsespätzle,109,0
+2026-09-23,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,108,0
+2026-09-23,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,41,0
+2026-09-23,Kantine Ost,Nacht,Spaghetti Bolognese,54,0
+2026-09-23,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,25,0
+2026-09-23,Kantine Ost,Nacht,Pizza Margherita,33,0
+2026-09-23,Kantine West,Früh,Gemüsecurry mit Reis,74,1
+2026-09-23,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,93,0
+2026-09-23,Kantine West,Früh,Linseneintopf,55,1
+2026-09-23,Kantine West,Früh,Currywurst mit Pommes,129,0
+2026-09-23,Kantine West,Spät,Currywurst mit Pommes,94,0
+2026-09-23,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,98,0
+2026-09-23,Kantine West,Spät,Linseneintopf,37,0
+2026-09-23,Kantine West,Spät,Pizza Margherita,85,1
+2026-09-23,Kantine West,Nacht,Spaghetti Bolognese,36,0
+2026-09-23,Kantine West,Nacht,Pizza Margherita,32,0
+2026-09-23,Kantine West,Nacht,Currywurst mit Pommes,39,0
+2026-09-23,Kantine West,Nacht,Lachsfilet mit Dillsoße,19,0
+2026-09-24,Kantine Ost,Früh,Pizza Margherita,81,0
+2026-09-24,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,115,0
+2026-09-24,Kantine Ost,Früh,Currywurst m. Pommes,111,0
+2026-09-24,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,77,0
+2026-09-24,Kantine Ost,Spät,Lachsfilet mit Dillsoße,74,0
+2026-09-24,Kantine Ost,Spät,Gemüsecurry mit Reis,61,0
+2026-09-24,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,125,0
+2026-09-24,Kantine Ost,Spät,Spaghetti Bolognese,108,0
+2026-09-24,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,38,0
+2026-09-24,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,38,1
+2026-09-24,Kantine Ost,Nacht,Käsespätzle,32,0
+2026-09-24,Kantine Ost,Nacht,Pizza Margherita,34,0
+2026-09-24,Kantine West,Früh,Currywurst mit Pommes,93,0
+2026-09-24,Kantine West,Früh,Pizza Margherita,72,0
+2026-09-24,Kantine West,Früh,Spaghetti Bolognese,80,0
+2026-09-24,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,77,0
+2026-09-24,Kantine West,Spät,Linseneintopf,42,0
+2026-09-24,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,80,0
+2026-09-24,Kantine West,Spät,Currywurst mit Pommes,122,0
+2026-09-24,Kantine West,Spät,Lachsfilet mit Dillsoße,60,0
+2026-09-24,Kantine West,Nacht,Currywurst mit Pommes,36,0
+2026-09-24,Kantine West,Nacht,Spaghetti Bolognese,34,0
+2026-09-24,Kantine West,Nacht,Käsespätzle,26,0
+2026-09-24,Kantine West,Nacht,Linseneintopf,13,0
+2026-09-25,Kantine Ost,Früh,Hähnchengeschnetzeltes mit Reis,67,0
+2026-09-25,Kantine Ost,Früh,Lachsfilet mit Dillsoße,65,0
+2026-09-25,Kantine Ost,Früh,Gemüsecurry mit Reis,59,0
+2026-09-25,Kantine Ost,Früh,Currywurst mit Pommes,125,0
+2026-09-25,Kantine Ost,Spät,Gemüsecurry mit Reis,50,0
+2026-09-25,Kantine Ost,Spät,Käsespätzle,80,0
+2026-09-25,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,99,0
+2026-09-25,Kantine Ost,Spät,Lachsfilet mit Dillsoße,60,0
+2026-09-25,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,31,0
+2026-09-25,Kantine Ost,Nacht,Pizza Margherita,31,0
+2026-09-25,Kantine Ost,Nacht,Gemüsecurry mit Reis,24,0
+2026-09-25,Kantine Ost,Nacht,Wiener Schnitzel m. Kartoffelsalat,33,0
+2026-09-25,Kantine West,Früh,Linseneintopf,42,0
+2026-09-25,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,85,0
+2026-09-25,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,76,0
+2026-09-25,Kantine West,Früh,Pizza Margherita,69,0
+2026-09-25,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,69,0
+2026-09-25,Kantine West,Spät,Gemüsecurry mit Reis,46,0
+2026-09-25,Kantine West,Spät,Linseneintopf,29,0
+2026-09-25,Kantine West,Spät,Currywurst mit Pommes,85,0
+2026-09-25,Kantine West,Nacht,Currywurst mit Pommes,29,0
+2026-09-25,Kantine West,Nacht,Lachsfilet mit Dillsoße,16,0
+2026-09-25,Kantine West,Nacht,Spaghetti Bolognese,26,0
+2026-09-25,Kantine West,Nacht,Pizza Margherita,24,0
+2026-09-28,Kantine Ost,Früh,Wiener Schnitzel m. Kartoffelsalat,170,1
+2026-09-28,Kantine Ost,Früh,Pizza Margherita,132,1
+2026-09-28,Kantine Ost,Früh,Gemüsecurry mit Reis,101,1
+2026-09-28,Kantine Ost,Früh,Linseneintopf,67,0
+2026-09-28,Kantine Ost,Spät,Pizza Margherita,133,0
+2026-09-28,Kantine Ost,Spät,Linseneintopf,59,0
+2026-09-28,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,126,1
+2026-09-28,Kantine Ost,Spät,Lachsfilet mit Dillsoße,88,0
+2026-09-28,Kantine Ost,Nacht,Currywurst mit Pommes,62,1
+2026-09-28,Kantine Ost,Nacht,Käsespätzle,47,1
+2026-09-28,Kantine Ost,Nacht,Linseneintopf,20,0
+2026-09-28,Kantine Ost,Nacht,Gemüsecurry mit Reis,30,0
+2026-09-28,Kantine West,Früh,Käsespätzle,119,1
+2026-09-28,Kantine West,Früh,Lachsfilet mit Dillsoße,79,0
+2026-09-28,Kantine West,Früh,Pizza Margherita,121,1
+2026-09-28,Kantine West,Früh,Linseneintopf,61,0
+2026-09-28,Kantine West,Spät,Gemüsecurry mit Reis,55,0
+2026-09-28,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,85,0
+2026-09-28,Kantine West,Spät,Käsespätzle,76,0
+2026-09-28,Kantine West,Spät,Spaghetti Bolognese,96,0
+2026-09-28,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,37,0
+2026-09-28,Kantine West,Nacht,Käsespätzle,36,0
+2026-09-28,Kantine West,Nacht,Lachsfilet mit Dillsoße,24,1
+2026-09-28,Kantine West,Nacht,Pizza Margherita,34,1
+2026-09-29,Kantine Ost,Früh,Spaghetti Bolognese,126,0
+2026-09-29,Kantine Ost,Früh,Käsespätzle,118,0
+2026-09-29,Kantine Ost,Früh,Currywurst mit Pommes,128,0
+2026-09-29,Kantine Ost,Früh,Lachsfilet mit Dillsoße,64,0
+2026-09-29,Kantine Ost,Spät,Käsespätzle ,107,1
+2026-09-29,Kantine Ost,Spät,Gemüsecurry mit Reis,69,0
+2026-09-29,Kantine Ost,Spät,Spaghetti Bolognese,113,0
+2026-09-29,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,104,0
+2026-09-29,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,36,0
+2026-09-29,Kantine Ost,Nacht,Linseneintopf,27,0
+2026-09-29,Kantine Ost,Nacht,Käsespätzle,57,0
+2026-09-29,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,47,0
+2026-09-29,Kantine West,Früh,Gemüsecurry mit Reis,77,0
+2026-09-29,Kantine West,Früh,Linseneintopf,53,1
+2026-09-29,Kantine West,Früh,Currywurst mit Pommes,144,1
+2026-09-29,Kantine West,Früh,Kaesespaetzle,109,1
+2026-09-29,Kantine West,Spät,Linseneintopf,50,0
+2026-09-29,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,93,0
+2026-09-29,Kantine West,Spät,Gemüsecurry mit Reis,81,0
+2026-09-29,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,103,0
+2026-09-29,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,30,0
+2026-09-29,Kantine West,Nacht,Spaghetti Bolognese,44,1
+2026-09-29,Kantine West,Nacht,Pizza Margherita,33,0
+2026-09-29,Kantine West,Nacht,Gemüsecurry mit Reis,25,0
+2026-09-30,Kantine Ost,Früh,Linseneintopf,53,0
+2026-09-30,Kantine Ost,Früh,Käsespätzle,112,1
+2026-09-30,Kantine Ost,Früh,Spaghetti Bolognese,130,0
+2026-09-30,Kantine Ost,Früh,Currywurst mit Pommes,130,0
+2026-09-30,Kantine Ost,Spät,Currywurst mit Pommes,119,0
+2026-09-30,Kantine Ost,Spät,Gemüsecurry mit Reis,75,0
+2026-09-30,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,97,0
+2026-09-30,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,100,0
+2026-09-30,Kantine Ost,Nacht,Kaesespaetzle,40,0
+2026-09-30,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,47,1
+2026-09-30,Kantine Ost,Nacht,Gemüsecurry mit Reis,30,1
+2026-09-30,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,36,0
+2026-09-30,Kantine West,Früh,Pizza Margherita,80,0
+2026-09-30,Kantine West,Früh,Spaghetti Bolognese,121,1
+2026-09-30,Kantine West,Früh,Hähnchengeschnetzeltes mit Reis,89,0
+2026-09-30,Kantine West,Früh,Lachsfilet mit Dillsoße,65,1
+2026-09-30,Kantine West,Spät,Linseneintopf,42,0
+2026-09-30,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,102,0
+2026-09-30,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,84,1
+2026-09-30,Kantine West,Spät,Spaghetti Bolognese,105,0
+2026-09-30,Kantine West,Nacht,Kaesespaetzle,30,0
+2026-09-30,Kantine West,Nacht,Spaghetti Bolognese,34,0
+2026-09-30,Kantine West,Nacht,Currywurst mit Pommes,41,0
+2026-09-30,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,27,1
+2026-10-01,Kantine Ost,Früh,Pizza Margherita,105,0
+2026-10-01,Kantine Ost,Früh,Spaghetti Bolognese,127,0
+2026-10-01,Kantine Ost,Früh,Lachsfilet mit Dillsoße,74,0
+2026-10-01,Kantine Ost,Früh,Käsespätzle,99,0
+2026-10-01,Kantine Ost,Spät,Currywurst mit Pommes,93,0
+2026-10-01,Kantine Ost,Spät,Pizza Margherita,72,0
+2026-10-01,Kantine Ost,Spät,Spaghetti Bolognese,96,0
+2026-10-01,Kantine Ost,Spät,Käsespätzle,75,0
+2026-10-01,Kantine Ost,Nacht,Currywurst mit Pommes,54,0
+2026-10-01,Kantine Ost,Nacht,Linseneintopf,20,0
+2026-10-01,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,45,0
+2026-10-01,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,24,0
+2026-10-01,Kantine West,Früh,Wiener Schnitzel m. Kartoffelsalat,114,0
+2026-10-01,Kantine West,Früh,Linseneintopf,43,0
+2026-10-01,Kantine West,Früh,Lachsfilet mit Dillsoße,62,0
+2026-10-01,Kantine West,Früh,Spaghetti Bolognese,134,0
+2026-10-01,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,91,0
+2026-10-01,Kantine West,Spät,Pizza Margherita,76,0
+2026-10-01,Kantine West,Spät,Käsespätzle,90,1
+2026-10-01,Kantine West,Spät,Gemüsecurry mit Reis,49,0
+2026-10-01,Kantine West,Nacht,Gemüsecurry mit Reis,29,0
+2026-10-01,Kantine West,Nacht,Linseneintopf,17,0
+2026-10-01,Kantine West,Nacht,Spaghetti Bolognese,48,0
+2026-10-01,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,31,0
+2026-10-02,Kantine Ost,Früh,Gemüsecurry mit Reis,58,0
+2026-10-02,Kantine Ost,Früh,Lachsfilet mit Dillsoße,57,0
+2026-10-02,Kantine Ost,Früh,Currywurst mit Pommes,100,0
+2026-10-02,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,98,0
+2026-10-02,Kantine Ost,Spät,Spaghetti Bolognese,72,0
+2026-10-02,Kantine Ost,Spät,currywurst mit pommes,81,0
+2026-10-02,Kantine Ost,Spät,Gemüsecurry mit Reis,51,0
+2026-10-02,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,59,0
+2026-10-02,Kantine Ost,Nacht,Linseneintopf,15,0
+2026-10-02,Kantine Ost,Nacht,Kaesespaetzle,32,0
+2026-10-02,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,34,0
+2026-10-02,Kantine Ost,Nacht,Pizza Margherita,33,0
+2026-10-02,Kantine West,Früh,Linseneintopf,37,0
+2026-10-02,Kantine West,Früh,Käsespätzle,67,0
+2026-10-02,Kantine West,Früh,Gemüsecurry mit Reis,54,0
+2026-10-02,Kantine West,Früh,Spaghetti bolognese,89,0
+2026-10-02,Kantine West,Spät,Linseneintopf,33,0
+2026-10-02,Kantine West,Spät,Spaghetti Bolognese,71,0
+2026-10-02,Kantine West,Spät,Currywurst mit Pommes,94,0
+2026-10-02,Kantine West,Spät,Lachsfilet mit Dillsoße,43,0
+2026-10-02,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,20,0
+2026-10-02,Kantine West,Nacht,Käsespätzle,29,0
+2026-10-02,Kantine West,Nacht,Lachsfilet mit Dillsoße,19,0
+2026-10-02,Kantine West,Nacht,Pizza Margherita,28,0
+2026-10-05,Kantine Ost,Früh,Linseneintopf,58,0
+2026-10-05,Kantine Ost,Früh,Käsespätzle,121,0
+2026-10-05,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,97,0
+2026-10-05,Kantine Ost,Früh,Currywurst mit Pommes,169,1
+2026-10-05,Kantine Ost,Spät,Linseneintopf,57,0
+2026-10-05,Kantine Ost,Spät,Pizza Margherita,109,0
+2026-10-05,Kantine Ost,Spät,Currywurst mit Pommes,129,0
+2026-10-05,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,99,0
+2026-10-05,Kantine Ost,Nacht,Linseneintopf,25,1
+2026-10-05,Kantine Ost,Nacht,Käsespätzle,50,0
+2026-10-05,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,39,0
+2026-10-05,Kantine Ost,Nacht,Pizza Margherita,49,0
+2026-10-05,Kantine West,Früh,Linseneintopf,56,0
+2026-10-05,Kantine West,Früh,Gemüsecurry mit Reis,75,0
+2026-10-05,Kantine West,Früh,Lachsfilet mit Dillsoße,70,0
+2026-10-05,Kantine West,Früh,Currywurst mit Pommes,155,0
+2026-10-05,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,67,0
+2026-10-05,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,91,0
+2026-10-05,Kantine West,Spät,Currywurst mit Pommes,121,1
+2026-10-05,Kantine West,Spät,Lachsfilet mit Dillsoße,53,0
+2026-10-05,Kantine West,Nacht,Lachsfilet mit Dillsoße,22,1
+2026-10-05,Kantine West,Nacht,Wiener Schnitzel m. Kartoffelsalat,33,0
+2026-10-05,Kantine West,Nacht,Currywurst m. Pommes,49,1
+2026-10-05,Kantine West,Nacht,Pizza Margherita,31,0
+2026-10-06,Kantine Ost,Früh,Lachsfilet mit Dillsoße,97,0
+2026-10-06,Kantine Ost,Früh,Linseneintopf,84,1
+2026-10-06,Kantine Ost,Früh,Gemüsecurry mit Reis,112,0
+2026-10-06,Kantine Ost,Früh,Pizza Margherita,152,1
+2026-10-06,Kantine Ost,Spät,Spaghetti Bolognese ,141,0
+2026-10-06,Kantine Ost,Spät,Lachsfilet mit Dillsoße,86,0
+2026-10-06,Kantine Ost,Spät,Linseneintopf,59,0
+2026-10-06,Kantine Ost,Spät,Gemüsecurry mit Reis,97,1
+2026-10-06,Kantine Ost,Nacht,Spaghetti bolognese,48,1
+2026-10-06,Kantine Ost,Nacht,Hähnchengeschnetzeltes mit Reis,35,0
+2026-10-06,Kantine Ost,Nacht,Käsespätzle,39,1
+2026-10-06,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,46,1
+2026-10-06,Kantine West,Früh,Lachsfilet mit Dillsoße,62,0
+2026-10-06,Kantine West,Früh,Spaghetti Bolognese ,108,0
+2026-10-06,Kantine West,Früh,Pizza Margherita,88,0
+2026-10-06,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,102,0
+2026-10-06,Kantine West,Spät,Spaghetti Bolognese,112,0
+2026-10-06,Kantine West,Spät,Pizza Margherita,109,0
+2026-10-06,Kantine West,Spät,Lachsfilet mit Dillsoße,74,1
+2026-10-06,Kantine West,Spät,Linseneintopf,47,0
+2026-10-06,Kantine West,Nacht,Pizza Margherita,28,0
+2026-10-06,Kantine West,Nacht,Spaghetti Bolognese,33,0
+2026-10-06,Kantine West,Nacht,Currywurst mit Pommes,39,1
+2026-10-06,Kantine West,Nacht,Kaesespaetzle,28,0
+2026-10-07,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,114,0
+2026-10-07,Kantine Ost,Früh,Lachsfilet mit Dillsoße,73,0
+2026-10-07,Kantine Ost,Früh,Spaghetti Bolognese,118,0
+2026-10-07,Kantine Ost,Früh,Käsespätzle,121,0
+2026-10-07,Kantine Ost,Spät,Käsespätzle,106,0
+2026-10-07,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,117,0
+2026-10-07,Kantine Ost,Spät,Gemüsecurry mit Reis,62,0
+2026-10-07,Kantine Ost,Spät,Pizza Margherita,101,0
+2026-10-07,Kantine Ost,Nacht,Currywurst mit Pommes,56,1
+2026-10-07,Kantine Ost,Nacht,Pizza Margherita,33,0
+2026-10-07,Kantine Ost,Nacht,Linseneintopf,20,0
+2026-10-07,Kantine Ost,Nacht,Wiener Schnitzel m. Kartoffelsalat,41,0
+2026-10-07,Kantine West,Früh,Käsespätzle,97,0
+2026-10-07,Kantine West,Früh,Linseneintopf,46,0
+2026-10-07,Kantine West,Früh,Gemüsecurry mit Reis,75,0
+2026-10-07,Kantine West,Früh,Spaghetti Bolognese,109,0
+2026-10-07,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,123,0
+2026-10-07,Kantine West,Spät,Pizza Margherita,85,0
+2026-10-07,Kantine West,Spät,Linseneintopf,53,1
+2026-10-07,Kantine West,Spät,Lachsfilet mit Dillsoße,61,0
+2026-10-07,Kantine West,Nacht,Currywurst mit Pommes,36,0
+2026-10-07,Kantine West,Nacht,Käsespätzle,31,1
+2026-10-07,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,27,0
+2026-10-07,Kantine West,Nacht,Wiener Schnitzel m. Kartoffelsalat,36,1
+2026-10-08,Kantine Ost,Früh,Käsespätzle,126,0
+2026-10-08,Kantine Ost,Früh,Gemüsecurry mit Reis,71,0
+2026-10-08,Kantine Ost,Früh,Pizza Margherita,101,0
+2026-10-08,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,103,0
+2026-10-08,Kantine Ost,Spät,Pizza Margherita,99,0
+2026-10-08,Kantine Ost,Spät,Linseneintopf,61,0
+2026-10-08,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,104,0
+2026-10-08,Kantine Ost,Spät,Gemüsecurry mit Reis,97,0
+2026-10-08,Kantine Ost,Nacht,Linseneintopf,24,0
+2026-10-08,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,27,0
+2026-10-08,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,46,0
+2026-10-08,Kantine Ost,Nacht,Käsespätzle,48,0
+2026-10-08,Kantine West,Früh,Lachsfilet mit Dillsoße,63,0
+2026-10-08,Kantine West,Früh,Currywurst mit Pommes,98,0
+2026-10-08,Kantine West,Früh,Käsespätzle,85,0
+2026-10-08,Kantine West,Früh,Pizza Margherita,87,0
+2026-10-08,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,82,0
+2026-10-08,Kantine West,Spät,Spaghetti Bolognese,70,0
+2026-10-08,Kantine West,Spät,Currywurst mit Pommes,77,0
+2026-10-08,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,56,0
+2026-10-08,Kantine West,Nacht,Gemüsecurry mit Reis,23,0
+2026-10-08,Kantine West,Nacht,Pizza Margherita,33,0
+2026-10-08,Kantine West,Nacht,Lachsfilet mit Dillsoße,26,0
+2026-10-08,Kantine West,Nacht,Käsespätzle,38,0
+2026-10-09,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,80,0
+2026-10-09,Kantine Ost,Früh,Spaghetti Bolognese,94,0
+2026-10-09,Kantine Ost,Früh,Linseneintopf,43,0
+2026-10-09,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,93,0
+2026-10-09,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,73,0
+2026-10-09,Kantine Ost,Spät,Pizza Margherita,65,0
+2026-10-09,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,80,0
+2026-10-09,Kantine Ost,Spät,Käsespätzle,63,0
+2026-10-09,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,30,0
+2026-10-09,Kantine Ost,Nacht,Gemüsecurry mit Reis,22,0
+2026-10-09,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,20,0
+2026-10-09,Kantine Ost,Nacht,Currywurst mit Pommes,40,0
+2026-10-09,Kantine West,Früh,Gemüsecurry mit Reis,49,0
+2026-10-09,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,68,0
+2026-10-09,Kantine West,Früh,Currywurst mit Pommes,95,0
+2026-10-09,Kantine West,Früh,Linseneintopf,40,0
+2026-10-09,Kantine West,Spät,Pizza Margherita,52,0
+2026-10-09,Kantine West,Spät,Currywurst mit Pommes,71,0
+2026-10-09,Kantine West,Spät,Spaghetti Bolognese,75,0
+2026-10-09,Kantine West,Spät,Linseneintopf,27,0
+2026-10-09,Kantine West,Nacht,Gemüsecurry mit Reis,23,0
+2026-10-09,Kantine West,Nacht,Käsespätzle,30,0
+2026-10-09,Kantine West,Nacht,Linseneintopf,15,0
+2026-10-09,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,23,0
+2026-10-12,Kantine Ost,Früh,Currywurst m. Pommes,134,0
+2026-10-12,Kantine Ost,Früh,Lachsfilet mit Dillsoße,63,0
+2026-10-12,Kantine Ost,Früh,Spaghetti Bolognese,126,0
+2026-10-12,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,97,0
+2026-10-12,Kantine Ost,Spät,Gemüsecurry mit Reis,80,0
+2026-10-12,Kantine Ost,Spät,Käsespätzle,107,0
+2026-10-12,Kantine Ost,Spät,Spaghetti Bolognese ,131,0
+2026-10-12,Kantine Ost,Spät,Lachsfilet mit Dillsoße,79,1
+2026-10-12,Kantine Ost,Nacht,Pizza Margherita,49,1
+2026-10-12,Kantine Ost,Nacht,Käsespätzle,45,0
+2026-10-12,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,38,0
+2026-10-12,Kantine Ost,Nacht,Linseneintopf,24,0
+2026-10-12,Kantine West,Früh,Käsespätzle,120,1
+2026-10-12,Kantine West,Früh,Gemüsecurry mit Reis,86,0
+2026-10-12,Kantine West,Früh,Linseneintopf,66,1
+2026-10-12,Kantine West,Früh,Hähnchengeschnetzeltes mit Reis,107,0
+2026-10-12,Kantine West,Spät,Käsespätzle,75,0
+2026-10-12,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,103,0
+2026-10-12,Kantine West,Spät,Lachsfilet mit Dillsoße,54,0
+2026-10-12,Kantine West,Spät,Spaghetti Bolognese,110,1
+2026-10-12,Kantine West,Nacht,Pizza Margherita,30,0
+2026-10-12,Kantine West,Nacht,Spaghetti Bolognese,35,0
+2026-10-12,Kantine West,Nacht,Käsespätzle,33,1
+2026-10-12,Kantine West,Nacht,Currywurst mit Pommes,34,0
+2026-10-13,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,129,1
+2026-10-13,Kantine Ost,Früh,Pizza Margherita,110,1
+2026-10-13,Kantine Ost,Früh,Gemüsecurry mit Reis,82,0
+2026-10-13,Kantine Ost,Früh,Spaghetti Bolognese,121,0
+2026-10-13,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,111,0
+2026-10-13,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,103,0
+2026-10-13,Kantine Ost,Spät,Spaghetti bolognese,112,0
+2026-10-13,Kantine Ost,Spät,Lachsfilet mit Dillsoße,68,1
+2026-10-13,Kantine Ost,Nacht,Käsespätzle,49,0
+2026-10-13,Kantine Ost,Nacht,Currywurst mit Pommes,56,0
+2026-10-13,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,30,1
+2026-10-13,Kantine Ost,Nacht,Linseneintopf,23,1
+2026-10-13,Kantine West,Früh,Pizza Margherita,120,0
+2026-10-13,Kantine West,Früh,Linseneintopf,62,0
+2026-10-13,Kantine West,Früh,Gemüsecurry mit Reis,88,1
+2026-10-13,Kantine West,Früh,Hähnchengeschnetzeltes mit Reis,109,1
+2026-10-13,Kantine West,Spät,Pizza Margherita,91,1
+2026-10-13,Kantine West,Spät,Käsespätzle,91,1
+2026-10-13,Kantine West,Spät,Currywurst mit Pommes,119,0
+2026-10-13,Kantine West,Spät,Linseneintopf,41,0
+2026-10-13,Kantine West,Nacht,Käsespätzle,36,1
+2026-10-13,Kantine West,Nacht,Lachsfilet mit Dillsoße,21,0
+2026-10-13,Kantine West,Nacht,Spaghetti Bolognese,39,0
+2026-10-13,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,31,0
+2026-10-14,Kantine Ost,Früh,Gemüsecurry mit Reis,79,1
+2026-10-14,Kantine Ost,Früh,Currywurst mit Pommes,151,0
+2026-10-14,Kantine Ost,Früh,Pizza Margherita,110,1
+2026-10-14,Kantine Ost,Früh,Käsespätzle,103,0
+2026-10-14,Kantine Ost,Spät,Hähnchengeschnetzeltes mit Reis,74,0
+2026-10-14,Kantine Ost,Spät,Pizza Margherita,92,0
+2026-10-14,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,108,1
+2026-10-14,Kantine Ost,Spät,Currywurst mit Pommes,134,0
+2026-10-14,Kantine Ost,Nacht,Spaghetti Bolognese,57,0
+2026-10-14,Kantine Ost,Nacht,Linseneintopf,25,1
+2026-10-14,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,30,0
+2026-10-14,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,44,1
+2026-10-14,Kantine West,Früh,Currywurst mit Pommes,107,0
+2026-10-14,Kantine West,Früh,Spaghetti Bolognese,92,0
+2026-10-14,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,79,0
+2026-10-14,Kantine West,Früh,Käsespätzle,88,1
+2026-10-14,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,66,0
+2026-10-14,Kantine West,Spät,Currywurst mit Pommes,100,0
+2026-10-14,Kantine West,Spät,Spaghetti Bolognese,98,1
+2026-10-14,Kantine West,Spät,Gemüsecurry mit Reis,54,0
+2026-10-14,Kantine West,Nacht,Gemüsecurry mit Reis,21,0
+2026-10-14,Kantine West,Nacht,Wiener Schnitzel m. Kartoffelsalat,38,0
+2026-10-14,Kantine West,Nacht,Pizza Margherita,32,1
+2026-10-14,Kantine West,Nacht,Spaghetti Bolognese,35,0
+2026-10-15,Kantine Ost,Früh,Käsespätzle,138,0
+2026-10-15,Kantine Ost,Früh,Pizza Margherita,106,0
+2026-10-15,Kantine Ost,Früh,Linseneintopf,61,0
+2026-10-15,Kantine Ost,Früh,Lachsfilet mit Dillsoße,80,0
+2026-10-15,Kantine Ost,Spät,Pizza Margherita,75,0
+2026-10-15,Kantine Ost,Spät,Spaghetti Bolognese,125,1
+2026-10-15,Kantine Ost,Spät,Linseneintopf,41,0
+2026-10-15,Kantine Ost,Spät,Currywurst mit Pommes,116,0
+2026-10-15,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,39,0
+2026-10-15,Kantine Ost,Nacht,Gemüsecurry mit Reis,38,0
+2026-10-15,Kantine Ost,Nacht,Pizza Margherita,46,0
+2026-10-15,Kantine Ost,Nacht,Linseneintopf,26,1
+2026-10-15,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,106,1
+2026-10-15,Kantine West,Früh,Spaghetti Bolognese,111,0
+2026-10-15,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,79,0
+2026-10-15,Kantine West,Früh,Lachsfilet mit Dillsoße,53,0
+2026-10-15,Kantine West,Spät,Käsespätzle,80,0
+2026-10-15,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,94,0
+2026-10-15,Kantine West,Spät,Currywurst mit Pommes,93,0
+2026-10-15,Kantine West,Spät,Linseneintopf,36,0
+2026-10-15,Kantine West,Nacht,Käsespätzle,33,0
+2026-10-15,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,33,0
+2026-10-15,Kantine West,Nacht,Gemüsecurry mit Reis,23,0
+2026-10-15,Kantine West,Nacht,Spaghetti Bolognese,34,0
+2026-10-16,Kantine Ost,Früh,Lachsfilet mit Dillsoße,53,0
+2026-10-16,Kantine Ost,Früh,Gemüsecurry mit Reis,66,0
+2026-10-16,Kantine Ost,Früh,Spaghetti Bolognese,113,0
+2026-10-16,Kantine Ost,Früh,Käsespätzle,82,0
+2026-10-16,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,83,0
+2026-10-16,Kantine Ost,Spät,Pizza Margherita,83,0
+2026-10-16,Kantine Ost,Spät,Gemüsecurry mit Reis,46,0
+2026-10-16,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,75,0
+2026-10-16,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,18,0
+2026-10-16,Kantine Ost,Nacht,Pizza Margherita,32,0
+2026-10-16,Kantine Ost,Nacht,Currywurst mit Pommes,42,0
+2026-10-16,Kantine Ost,Nacht,Gemüsecurry mit Reis,20,0
+2026-10-16,Kantine West,Früh,Gemüsecurry mit Reis,45,0
+2026-10-16,Kantine West,Früh,Pizza Margherita,66,0
+2026-10-16,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,73,0
+2026-10-16,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,59,0
+2026-10-16,Kantine West,Spät,Lachsfilet mit Dillsoße,42,0
+2026-10-16,Kantine West,Spät,Wiener Schnitzel m. Kartoffelsalat,63,0
+2026-10-16,Kantine West,Spät,Pizza Margherita,63,0
+2026-10-16,Kantine West,Spät,Käsespätzle,61,0
+2026-10-16,Kantine West,Nacht,Käsespätzle,25,0
+2026-10-16,Kantine West,Nacht,Pizza Margherita,30,0
+2026-10-16,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,25,0
+2026-10-16,Kantine West,Nacht,Linseneintopf,12,0
+2026-10-19,Kantine Ost,Früh,Spaghetti Bolognese,126,1
+2026-10-19,Kantine Ost,Früh,Pizza Margherita,103,1
+2026-10-19,Kantine Ost,Früh,Currywurst mit Pommes,137,0
+2026-10-19,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,98,0
+2026-10-19,Kantine Ost,Spät,Gemüsecurry mit Reis,72,0
+2026-10-19,Kantine Ost,Spät,Lachsfilet mit Dillsoße,84,1
+2026-10-19,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,136,0
+2026-10-19,Kantine Ost,Spät,Pizza Margherita,109,0
+2026-10-19,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,33,0
+2026-10-19,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,45,1
+2026-10-19,Kantine Ost,Nacht,Gemüsecurry mit Reis,31,1
+2026-10-19,Kantine Ost,Nacht,Currywurst mit Pommes,51,0
+2026-10-19,Kantine West,Früh,Gemüsecurry mit Reis,60,0
+2026-10-19,Kantine West,Früh,Spaghetti Bolognese,126,1
+2026-10-19,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,91,0
+2026-10-19,Kantine West,Früh,Pizza Margherita,90,0
+2026-10-19,Kantine West,Spät,currywurst mit pommes,101,0
+2026-10-19,Kantine West,Spät,Pizza Margherita,73,0
+2026-10-19,Kantine West,Spät,Käsespätzle,77,0
+2026-10-19,Kantine West,Spät,Gemüsecurry mit Reis,64,0
+2026-10-19,Kantine West,Nacht,Linseneintopf,22,0
+2026-10-19,Kantine West,Nacht,Gemüsecurry mit Reis,32,0
+2026-10-19,Kantine West,Nacht,Lachsfilet mit Dillsoße,29,1
+2026-10-19,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,50,1
+2026-10-20,Kantine Ost,Früh,Käsespätzle ,94,0
+2026-10-20,Kantine Ost,Früh,Currywurst mit Pommes,139,1
+2026-10-20,Kantine Ost,Früh,Pizza Margherita,95,0
+2026-10-20,Kantine Ost,Früh,Spaghetti bolognese,129,1
+2026-10-20,Kantine Ost,Spät,currywurst mit pommes,139,0
+2026-10-20,Kantine Ost,Spät,Käsespätzle,88,0
+2026-10-20,Kantine Ost,Spät,Pizza Margherita,92,1
+2026-10-20,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,88,1
+2026-10-20,Kantine Ost,Nacht,Currywurst mit Pommes,48,0
+2026-10-20,Kantine Ost,Nacht,Wiener Schnitzel m. Kartoffelsalat,46,1
+2026-10-20,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,39,1
+2026-10-20,Kantine Ost,Nacht,Gemüsecurry mit Reis,30,1
+2026-10-20,Kantine West,Früh,Pizza Margherita,109,0
+2026-10-20,Kantine West,Früh,Linseneintopf,66,1
+2026-10-20,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,143,1
+2026-10-20,Kantine West,Früh,Lachsfilet mit Dillsoße,78,1
+2026-10-20,Kantine West,Spät,Linseneintopf,53,0
+2026-10-20,Kantine West,Spät,Gemüsecurry mit Reis,77,0
+2026-10-20,Kantine West,Spät,currywurst mit pommes,148,0
+2026-10-20,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,92,0
+2026-10-20,Kantine West,Nacht,Spaghetti Bolognese,41,1
+2026-10-20,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,31,1
+2026-10-20,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,33,0
+2026-10-20,Kantine West,Nacht,Pizza Margherita,28,0
+2026-10-21,Kantine Ost,Früh,Pizza Margherita,119,0
+2026-10-21,Kantine Ost,Früh,Lachsfilet mit Dillsoße,90,0
+2026-10-21,Kantine Ost,Früh,Linseneintopf,68,0
+2026-10-21,Kantine Ost,Früh,Käsespätzle,133,0
+2026-10-21,Kantine Ost,Spät,Pizza Margherita,106,0
+2026-10-21,Kantine Ost,Spät,Gemüsecurry mit Reis,86,0
+2026-10-21,Kantine Ost,Spät,Lachsfilet mit Dillsoße,69,0
+2026-10-21,Kantine Ost,Spät,Spaghetti Bolognese,136,0
+2026-10-21,Kantine Ost,Nacht,Linseneintopf,22,0
+2026-10-21,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,31,0
+2026-10-21,Kantine Ost,Nacht,Spaghetti Bolognese,52,0
+2026-10-21,Kantine Ost,Nacht,Kaesespaetzle,49,0
+2026-10-21,Kantine West,Früh,Linseneintopf,40,0
+2026-10-21,Kantine West,Früh,Spaghetti Bolognese,113,1
+2026-10-21,Kantine West,Früh,Currywurst mit Pommes,102,0
+2026-10-21,Kantine West,Früh,Pizza Margherita,92,1
+2026-10-21,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,74,0
+2026-10-21,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,70,0
+2026-10-21,Kantine West,Spät,Pizza Margherita,63,0
+2026-10-21,Kantine West,Spät,Spaghetti bolognese,84,0
+2026-10-21,Kantine West,Nacht,Spaghetti Bolognese,35,0
+2026-10-21,Kantine West,Nacht,Lachsfilet mit Dillsoße,19,0
+2026-10-21,Kantine West,Nacht,Currywurst mit Pommes,44,1
+2026-10-21,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,33,0
+2026-10-22,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,138,0
+2026-10-22,Kantine Ost,Früh,Currywurst mit Pommes,146,0
+2026-10-22,Kantine Ost,Früh,Linseneintopf,54,0
+2026-10-22,Kantine Ost,Früh,Lachsfilet mit Dillsoße,73,0
+2026-10-22,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,90,0
+2026-10-22,Kantine Ost,Spät,Käsespätzle,91,0
+2026-10-22,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,101,0
+2026-10-22,Kantine Ost,Spät,Pizza Margherita,93,0
+2026-10-22,Kantine Ost,Nacht,Käsespätzle,41,0
+2026-10-22,Kantine Ost,Nacht,Gemüsecurry mit Reis,25,0
+2026-10-22,Kantine Ost,Nacht,Wiener Schnitzel m. Kartoffelsalat,46,0
+2026-10-22,Kantine Ost,Nacht,Spaghetti Bolognese,41,0
+2026-10-22,Kantine West,Früh,Pizza Margherita,97,0
+2026-10-22,Kantine West,Früh,Gemüsecurry mit Reis,66,0
+2026-10-22,Kantine West,Früh,Käsespätzle ,81,0
+2026-10-22,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,85,0
+2026-10-22,Kantine West,Spät,Gemüsecurry mit Reis,50,0
+2026-10-22,Kantine West,Spät,Käsespätzle,82,0
+2026-10-22,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,73,0
+2026-10-22,Kantine West,Spät,Currywurst mit Pommes,84,0
+2026-10-22,Kantine West,Nacht,Linseneintopf,18,0
+2026-10-22,Kantine West,Nacht,Gemüsecurry mit Reis,24,0
+2026-10-22,Kantine West,Nacht,Spaghetti Bolognese,44,0
+2026-10-22,Kantine West,Nacht,Lachsfilet mit Dillsoße,27,0
+2026-10-23,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,109,0
+2026-10-23,Kantine Ost,Früh,Pizza Margherita,92,0
+2026-10-23,Kantine Ost,Früh,Hähnchengeschnetzeltes mit Reis,92,0
+2026-10-23,Kantine Ost,Früh,Linseneintopf,44,0
+2026-10-23,Kantine Ost,Spät,Linseneintopf,39,0
+2026-10-23,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,75,0
+2026-10-23,Kantine Ost,Spät,Käsespätzle,79,0
+2026-10-23,Kantine Ost,Spät,Gemüsecurry mit Reis,67,0
+2026-10-23,Kantine Ost,Nacht,Pizza Margherita,24,0
+2026-10-23,Kantine Ost,Nacht,Käsespätzle,27,0
+2026-10-23,Kantine Ost,Nacht,Gemüsecurry mit Reis,20,0
+2026-10-23,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,30,0
+2026-10-23,Kantine West,Früh,Lachsfilet mit Dillsoße,47,0
+2026-10-23,Kantine West,Früh,Linseneintopf,44,0
+2026-10-23,Kantine West,Früh,Käsespätzle,87,0
+2026-10-23,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,81,0
+2026-10-23,Kantine West,Spät,Linseneintopf,33,0
+2026-10-23,Kantine West,Spät,Gemüsecurry mit Reis,52,0
+2026-10-23,Kantine West,Spät,Spaghetti Bolognese ,99,0
+2026-10-23,Kantine West,Spät,Lachsfilet mit Dillsoße,49,0
+2026-10-23,Kantine West,Nacht,Lachsfilet mit Dillsoße,17,0
+2026-10-23,Kantine West,Nacht,Pizza Margherita,26,0
+2026-10-23,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,28,0
+2026-10-23,Kantine West,Nacht,Käsespätzle,25,0
+2026-10-26,Kantine Ost,Früh,Spaghetti Bolognese,117,0
+2026-10-26,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,98,0
+2026-10-26,Kantine Ost,Früh,Currywurst mit Pommes,146,0
+2026-10-26,Kantine Ost,Früh,Lachsfilet mit Dillsoße,68,0
+2026-10-26,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,120,1
+2026-10-26,Kantine Ost,Spät,Linseneintopf,74,0
+2026-10-26,Kantine Ost,Spät,Lachsfilet mit Dillsoße,96,0
+2026-10-26,Kantine Ost,Spät,Käsespätzle,129,0
+2026-10-26,Kantine Ost,Nacht,Pizza Margherita,43,1
+2026-10-26,Kantine Ost,Nacht,Currywurst mit Pommes,61,0
+2026-10-26,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,29,0
+2026-10-26,Kantine Ost,Nacht,Gemüsecurry mit Reis,31,0
+2026-10-26,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,110,0
+2026-10-26,Kantine West,Früh,Lachsfilet mit Dillsoße,58,0
+2026-10-26,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,83,0
+2026-10-26,Kantine West,Früh,Käsespätzle,95,0
+2026-10-26,Kantine West,Spät,Käsespätzle,84,1
+2026-10-26,Kantine West,Spät,Pizza Margherita,81,0
+2026-10-26,Kantine West,Spät,Currywurst mit Pommes,107,1
+2026-10-26,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,80,1
+2026-10-26,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,45,0
+2026-10-26,Kantine West,Nacht,Lachsfilet mit Dillsoße,31,1
+2026-10-26,Kantine West,Nacht,Linseneintopf,23,1
+2026-10-26,Kantine West,Nacht,Gemüsecurry mit Reis,33,0
+2026-10-27,Kantine Ost,Früh,Gemüsecurry mit Reis,80,0
+2026-10-27,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,140,0
+2026-10-27,Kantine Ost,Früh,Hähnchengeschnetzeltes mit Reis,97,0
+2026-10-27,Kantine Ost,Früh,Käsespätzle,131,1
+2026-10-27,Kantine Ost,Spät,Currywurst mit Pommes,124,1
+2026-10-27,Kantine Ost,Spät,Käsespätzle,91,0
+2026-10-27,Kantine Ost,Spät,Pizza Margherita,83,0
+2026-10-27,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,104,1
+2026-10-27,Kantine Ost,Nacht,Gemüsecurry mit Reis,29,1
+2026-10-27,Kantine Ost,Nacht,Currywurst mit Pommes,49,0
+2026-10-27,Kantine Ost,Nacht,Pizza Margherita,40,0
+2026-10-27,Kantine Ost,Nacht,Käsespätzle ,42,1
+2026-10-27,Kantine West,Früh,Pizza Margherita,84,0
+2026-10-27,Kantine West,Früh,Käsespätzle,77,0
+2026-10-27,Kantine West,Früh,Currywurst m. Pommes,117,0
+2026-10-27,Kantine West,Früh,Spaghetti Bolognese,105,1
+2026-10-27,Kantine West,Spät,Lachsfilet mit Dillsoße,64,1
+2026-10-27,Kantine West,Spät,Pizza Margherita,101,0
+2026-10-27,Kantine West,Spät,Gemüsecurry mit Reis,75,0
+2026-10-27,Kantine West,Spät,Spaghetti Bolognese,106,0
+2026-10-27,Kantine West,Nacht,Gemüsecurry mit Reis,25,0
+2026-10-27,Kantine West,Nacht,Spaghetti Bolognese,42,0
+2026-10-27,Kantine West,Nacht,Pizza Margherita,35,1
+2026-10-27,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,32,1
+2026-10-28,Kantine Ost,Früh,Kaesespaetzle,118,0
+2026-10-28,Kantine Ost,Früh,Linseneintopf,57,0
+2026-10-28,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,117,0
+2026-10-28,Kantine Ost,Früh,Pizza Margherita,130,0
+2026-10-28,Kantine Ost,Spät,Spaghetti bolognese,130,0
+2026-10-28,Kantine Ost,Spät,Gemüsecurry mit Reis,61,0
+2026-10-28,Kantine Ost,Spät,Käsespätzle,105,1
+2026-10-28,Kantine Ost,Spät,Pizza Margherita,99,1
+2026-10-28,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,40,0
+2026-10-28,Kantine Ost,Nacht,Pizza Margherita,41,0
+2026-10-28,Kantine Ost,Nacht,Käsespätzle,49,0
+2026-10-28,Kantine Ost,Nacht,Linseneintopf,25,0
+2026-10-28,Kantine West,Früh,Pizza Margherita,80,0
+2026-10-28,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,104,1
+2026-10-28,Kantine West,Früh,Lachsfilet mit Dillsoße,50,0
+2026-10-28,Kantine West,Früh,Currywurst mit Pommes,99,0
+2026-10-28,Kantine West,Spät,Käsespätzle,76,0
+2026-10-28,Kantine West,Spät,Spaghetti Bolognese,115,0
+2026-10-28,Kantine West,Spät,Lachsfilet mit Dillsoße,50,0
+2026-10-28,Kantine West,Spät,Hähnchengeschnetzeltes mit Reis,69,0
+2026-10-28,Kantine West,Nacht,Currywurst m. Pommes,40,0
+2026-10-28,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,30,0
+2026-10-28,Kantine West,Nacht,Linseneintopf,20,1
+2026-10-28,Kantine West,Nacht,Pizza Margherita,38,1
+2026-10-29,Kantine Ost,Früh,Lachsfilet mit Dillsoße,65,0
+2026-10-29,Kantine Ost,Früh,Pizza Margherita,117,0
+2026-10-29,Kantine Ost,Früh,Gemüsecurry mit Reis,81,0
+2026-10-29,Kantine Ost,Früh,Currywurst mit Pommes,167,0
+2026-10-29,Kantine Ost,Spät,Spaghetti Bolognese,109,0
+2026-10-29,Kantine Ost,Spät,Gemüsecurry mit Reis,66,0
+2026-10-29,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,92,0
+2026-10-29,Kantine Ost,Spät,Lachsfilet mit Dillsoße,64,0
+2026-10-29,Kantine Ost,Nacht,Spaghetti Bolognese,36,0
+2026-10-29,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,27,0
+2026-10-29,Kantine Ost,Nacht,Currywurst mit Pommes,37,0
+2026-10-29,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,37,0
+2026-10-29,Kantine West,Früh,Pizza Margherita,71,0
+2026-10-29,Kantine West,Früh,currywurst mit pommes,113,0
+2026-10-29,Kantine West,Früh,Spaghetti Bolognese,108,0
+2026-10-29,Kantine West,Früh,Linseneintopf,45,0
+2026-10-29,Kantine West,Spät,Pizza Margherita,86,0
+2026-10-29,Kantine West,Spät,Lachsfilet mit Dillsoße,54,0
+2026-10-29,Kantine West,Spät,Spaghetti Bolognese,94,0
+2026-10-29,Kantine West,Spät,Käsespätzle,92,0
+2026-10-29,Kantine West,Nacht,Currywurst mit Pommes,37,0
+2026-10-29,Kantine West,Nacht,Lachsfilet mit Dillsoße,19,0
+2026-10-29,Kantine West,Nacht,Pizza Margherita,32,0
+2026-10-29,Kantine West,Nacht,Käsespätzle,35,0
+2026-10-30,Kantine Ost,Früh,Käsespätzle,68,0
+2026-10-30,Kantine Ost,Früh,currywurst mit pommes,110,0
+2026-10-30,Kantine Ost,Früh,Lachsfilet mit Dillsoße,50,0
+2026-10-30,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,79,0
+2026-10-30,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,57,0
+2026-10-30,Kantine Ost,Spät,Pizza Margherita,78,0
+2026-10-30,Kantine Ost,Spät,Gemüsecurry mit Reis,47,0
+2026-10-30,Kantine Ost,Spät,Currywurst mit Pommes,87,0
+2026-10-30,Kantine Ost,Nacht,Hähnchengeschnetzeltes mit Reis,25,0
+2026-10-30,Kantine Ost,Nacht,Currywurst mit Pommes,37,0
+2026-10-30,Kantine Ost,Nacht,Pizza Margherita,27,0
+2026-10-30,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,24,0
+2026-10-30,Kantine West,Früh,Wiener Schnitzel m. Kartoffelsalat,85,0
+2026-10-30,Kantine West,Früh,Currywurst mit Pommes,83,0
+2026-10-30,Kantine West,Früh,Linseneintopf,34,0
+2026-10-30,Kantine West,Früh,Gemüsecurry mit Reis,50,0
+2026-10-30,Kantine West,Spät,Lachsfilet mit Dillsoße,43,0
+2026-10-30,Kantine West,Spät,Pizza Margherita,54,0
+2026-10-30,Kantine West,Spät,Hähnchengeschnetzeltes mit Reis,52,0
+2026-10-30,Kantine West,Spät,Currywurst mit Pommes,86,0
+2026-10-30,Kantine West,Nacht,Käsespätzle,21,0
+2026-10-30,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,23,0
+2026-10-30,Kantine West,Nacht,Spaghetti Bolognese,32,0
+2026-10-30,Kantine West,Nacht,Lachsfilet mit Dillsoße,18,0
+2026-11-02,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,127,1
+2026-11-02,Kantine Ost,Früh,Lachsfilet mit Dillsoße,74,1
+2026-11-02,Kantine Ost,Früh,Currywurst mit Pommes,139,0
+2026-11-02,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,114,0
+2026-11-02,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,111,1
+2026-11-02,Kantine Ost,Spät,Pizza Margherita,98,0
+2026-11-02,Kantine Ost,Spät,Gemüsecurry mit Reis,69,0
+2026-11-02,Kantine Ost,Spät,Wiener Schnitzel m. Kartoffelsalat,121,0
+2026-11-02,Kantine Ost,Nacht,Pizza Margherita,34,0
+2026-11-02,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,33,0
+2026-11-02,Kantine Ost,Nacht,Currywurst mit Pommes,49,0
+2026-11-02,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,45,1
+2026-11-02,Kantine West,Früh,Gemüsecurry mit Reis,73,0
+2026-11-02,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,93,0
+2026-11-02,Kantine West,Früh,Käsespätzle,91,0
+2026-11-02,Kantine West,Früh,Spaghetti Bolognese,120,0
+2026-11-02,Kantine West,Spät,Spaghetti Bolognese,112,1
+2026-11-02,Kantine West,Spät,Pizza Margherita,86,0
+2026-11-02,Kantine West,Spät,Kaesespaetzle,92,1
+2026-11-02,Kantine West,Spät,Linseneintopf,49,0
+2026-11-02,Kantine West,Nacht,Lachsfilet mit Dillsoße,22,0
+2026-11-02,Kantine West,Nacht,Spaghetti bolognese,43,0
+2026-11-02,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,36,0
+2026-11-02,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,32,1
+2026-11-03,Kantine Ost,Früh,Käsespätzle,133,1
+2026-11-03,Kantine Ost,Früh,Linseneintopf,62,0
+2026-11-03,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,110,0
+2026-11-03,Kantine Ost,Früh,Pizza Margherita,116,0
+2026-11-03,Kantine Ost,Spät,Linseneintopf,61,0
+2026-11-03,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,151,0
+2026-11-03,Kantine Ost,Spät,Lachsfilet mit Dillsoße,96,1
+2026-11-03,Kantine Ost,Spät,Gemüsecurry mit Reis,85,0
+2026-11-03,Kantine Ost,Nacht,Pizza Margherita,41,0
+2026-11-03,Kantine Ost,Nacht,Spaghetti Bolognese,56,0
+2026-11-03,Kantine Ost,Nacht,Linseneintopf,24,0
+2026-11-03,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,36,1
+2026-11-03,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,113,0
+2026-11-03,Kantine West,Früh,Linseneintopf,47,0
+2026-11-03,Kantine West,Früh,Käsespätzle,105,0
+2026-11-03,Kantine West,Früh,Pizza Margherita,89,0
+2026-11-03,Kantine West,Spät,Linseneintopf,54,1
+2026-11-03,Kantine West,Spät,Käsespätzle,97,0
+2026-11-03,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,116,1
+2026-11-03,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,95,0
+2026-11-03,Kantine West,Nacht,Gemüsecurry mit Reis,24,0
+2026-11-03,Kantine West,Nacht,Spaghetti Bolognese,48,1
+2026-11-03,Kantine West,Nacht,Wiener Schnitzel m. Kartoffelsalat,43,1
+2026-11-03,Kantine West,Nacht,Linseneintopf,21,1
+2026-11-04,Kantine Ost,Früh,Linseneintopf,69,1
+2026-11-04,Kantine Ost,Früh,Käsespätzle,114,0
+2026-11-04,Kantine Ost,Früh,Spaghetti Bolognese,130,0
+2026-11-04,Kantine Ost,Früh,Gemüsecurry mit Reis,94,0
+2026-11-04,Kantine Ost,Spät,Gemüsecurry mit Reis,87,0
+2026-11-04,Kantine Ost,Spät,Lachsfilet mit Dillsoße,80,0
+2026-11-04,Kantine Ost,Spät,Spaghetti bolognese,163,0
+2026-11-04,Kantine Ost,Spät,Linseneintopf,69,1
+2026-11-04,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,26,0
+2026-11-04,Kantine Ost,Nacht,Spaghetti Bolognese,47,0
+2026-11-04,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,34,0
+2026-11-04,Kantine Ost,Nacht,Currywurst mit Pommes,52,0
+2026-11-04,Kantine West,Früh,Lachsfilet mit Dillsoße,75,1
+2026-11-04,Kantine West,Früh,Pizza Margherita,110,0
+2026-11-04,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,114,0
+2026-11-04,Kantine West,Früh,Gemüsecurry mit Reis,85,1
+2026-11-04,Kantine West,Spät,Pizza Margherita,84,0
+2026-11-04,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,67,0
+2026-11-04,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,91,1
+2026-11-04,Kantine West,Spät,Spaghetti Bolognese,90,0
+2026-11-04,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,38,1
+2026-11-04,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,32,0
+2026-11-04,Kantine West,Nacht,Spaghetti Bolognese,44,0
+2026-11-04,Kantine West,Nacht,Gemüsecurry mit Reis,26,1
+2026-11-05,Kantine Ost,Früh,currywurst mit pommes,164,0
+2026-11-05,Kantine Ost,Früh,Linseneintopf,58,0
+2026-11-05,Kantine Ost,Früh,Pizza Margherita,103,0
+2026-11-05,Kantine Ost,Früh,Hähnchengeschnetzeltes mit Reis,109,1
+2026-11-05,Kantine Ost,Spät,Spaghetti Bolognese,113,0
+2026-11-05,Kantine Ost,Spät,Pizza Margherita,76,0
+2026-11-05,Kantine Ost,Spät,Gemüsecurry mit Reis,65,0
+2026-11-05,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,117,0
+2026-11-05,Kantine Ost,Nacht,Spaghetti Bolognese,45,0
+2026-11-05,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,31,0
+2026-11-05,Kantine Ost,Nacht,Linseneintopf,19,0
+2026-11-05,Kantine Ost,Nacht,Currywurst mit Pommes,50,0
+2026-11-05,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,89,1
+2026-11-05,Kantine West,Früh,Spaghetti Bolognese,98,0
+2026-11-05,Kantine West,Früh,Gemüsecurry mit Reis,66,0
+2026-11-05,Kantine West,Früh,Pizza Margherita,81,0
+2026-11-05,Kantine West,Spät,Linseneintopf,38,0
+2026-11-05,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,88,0
+2026-11-05,Kantine West,Spät,Käsespätzle,93,0
+2026-11-05,Kantine West,Spät,Pizza Margherita,77,0
+2026-11-05,Kantine West,Nacht,Lachsfilet mit Dillsoße,24,0
+2026-11-05,Kantine West,Nacht,Linseneintopf,19,0
+2026-11-05,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,41,0
+2026-11-05,Kantine West,Nacht,Spaghetti Bolognese,48,0
+2026-11-06,Kantine Ost,Früh,currywurst mit pommes,105,0
+2026-11-06,Kantine Ost,Früh,Gemüsecurry mit Reis,52,0
+2026-11-06,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,84,0
+2026-11-06,Kantine Ost,Früh,Käsespätzle,85,0
+2026-11-06,Kantine Ost,Spät,Gemüsecurry mit Reis,58,0
+2026-11-06,Kantine Ost,Spät,Currywurst mit Pommes,88,0
+2026-11-06,Kantine Ost,Spät,Pizza Margherita,75,0
+2026-11-06,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,67,0
+2026-11-06,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,37,0
+2026-11-06,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,19,0
+2026-11-06,Kantine Ost,Nacht,Pizza Margherita,26,0
+2026-11-06,Kantine Ost,Nacht,Käsespätzle,29,0
+2026-11-06,Kantine West,Früh,Currywurst mit Pommes,94,0
+2026-11-06,Kantine West,Früh,Linseneintopf,34,0
+2026-11-06,Kantine West,Früh,Kaesespaetzle,72,0
+2026-11-06,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,83,0
+2026-11-06,Kantine West,Spät,Lachsfilet mit Dillsoße,51,0
+2026-11-06,Kantine West,Spät,Linseneintopf,32,0
+2026-11-06,Kantine West,Spät,Käsespätzle,65,0
+2026-11-06,Kantine West,Spät,Spaghetti Bolognese,92,0
+2026-11-06,Kantine West,Nacht,Spaghetti Bolognese,27,0
+2026-11-06,Kantine West,Nacht,Lachsfilet mit Dillsoße,16,0
+2026-11-06,Kantine West,Nacht,Wiener Schnitzel m. Kartoffelsalat,27,0
+2026-11-06,Kantine West,Nacht,Linseneintopf,14,0
+2026-11-09,Kantine Ost,Früh,Lachsfilet mit Dillsoße,111,1
+2026-11-09,Kantine Ost,Früh,Linseneintopf,79,0
+2026-11-09,Kantine Ost,Früh,Gemüsecurry mit Reis,114,0
+2026-11-09,Kantine Ost,Früh,Käsespätzle,157,1
+2026-11-09,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,123,1
+2026-11-09,Kantine Ost,Spät,Linseneintopf,63,0
+2026-11-09,Kantine Ost,Spät,Käsespätzle,122,0
+2026-11-09,Kantine Ost,Spät,Gemüsecurry mit Reis,93,0
+2026-11-09,Kantine Ost,Nacht,Käsespätzle,47,1
+2026-11-09,Kantine Ost,Nacht,Pizza Margherita,48,1
+2026-11-09,Kantine Ost,Nacht,Gemüsecurry mit Reis,31,0
+2026-11-09,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,36,0
+2026-11-09,Kantine West,Früh,Pizza Margherita,89,0
+2026-11-09,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,97,0
+2026-11-09,Kantine West,Früh,Lachsfilet mit Dillsoße,65,1
+2026-11-09,Kantine West,Früh,Currywurst mit Pommes,110,0
+2026-11-09,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,83,0
+2026-11-09,Kantine West,Spät,Wiener Schnitzel m. Kartoffelsalat,98,0
+2026-11-09,Kantine West,Spät,Gemüsecurry mit Reis,61,0
+2026-11-09,Kantine West,Spät,Pizza Margherita,84,0
+2026-11-09,Kantine West,Nacht,Linseneintopf,20,0
+2026-11-09,Kantine West,Nacht,Lachsfilet mit Dillsoße,27,0
+2026-11-09,Kantine West,Nacht,Pizza Margherita,36,0
+2026-11-09,Kantine West,Nacht,Spaghetti Bolognese,43,0
+2026-11-10,Kantine Ost,Früh,Gemüsecurry mit Reis,105,1
+2026-11-10,Kantine Ost,Früh,Linseneintopf,81,0
+2026-11-10,Kantine Ost,Früh,Spaghetti Bolognese,177,1
+2026-11-10,Kantine Ost,Früh,Lachsfilet mit Dillsoße,99,0
+2026-11-10,Kantine Ost,Spät,Spaghetti Bolognese,142,1
+2026-11-10,Kantine Ost,Spät,Pizza Margherita,106,1
+2026-11-10,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,114,1
+2026-11-10,Kantine Ost,Spät,Lachsfilet mit Dillsoße,80,1
+2026-11-10,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,49,1
+2026-11-10,Kantine Ost,Nacht,Kaesespaetzle,41,0
+2026-11-10,Kantine Ost,Nacht,Linseneintopf,20,0
+2026-11-10,Kantine Ost,Nacht,Spaghetti Bolognese,57,1
+2026-11-10,Kantine West,Früh,Pizza Margherita,86,0
+2026-11-10,Kantine West,Früh,Spaghetti Bolognese,123,0
+2026-11-10,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,81,0
+2026-11-10,Kantine West,Früh,Gemüsecurry mit Reis,66,0
+2026-11-10,Kantine West,Spät,Hähnchengeschnetzeltes mit Reis,91,0
+2026-11-10,Kantine West,Spät,Linseneintopf,46,0
+2026-11-10,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,114,0
+2026-11-10,Kantine West,Spät,Pizza Margherita,86,0
+2026-11-10,Kantine West,Nacht,Hähnchengeschnetzeltes mit Reis,35,0
+2026-11-10,Kantine West,Nacht,Linseneintopf,20,0
+2026-11-10,Kantine West,Nacht,Gemüsecurry mit Reis,31,1
+2026-11-10,Kantine West,Nacht,Käsespätzle ,41,0
+2026-11-11,Kantine Ost,Früh,Linseneintopf,64,0
+2026-11-11,Kantine Ost,Früh,Gemüsecurry mit Reis,84,0
+2026-11-11,Kantine Ost,Früh,Wiener Schnitzel mit Kartoffelsalat,150,0
+2026-11-11,Kantine Ost,Früh,Pizza Margherita,131,1
+2026-11-11,Kantine Ost,Spät,Spaghetti Bolognese,126,0
+2026-11-11,Kantine Ost,Spät,Wiener Schnitzel m. Kartoffelsalat,117,0
+2026-11-11,Kantine Ost,Spät,Linseneintopf,45,0
+2026-11-11,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,92,0
+2026-11-11,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,29,0
+2026-11-11,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,44,1
+2026-11-11,Kantine Ost,Nacht,Gemüsecurry mit Reis,32,0
+2026-11-11,Kantine Ost,Nacht,Spaghetti Bolognese ,57,0
+2026-11-11,Kantine West,Früh,Pizza Margherita,124,1
+2026-11-11,Kantine West,Früh,Linseneintopf,51,0
+2026-11-11,Kantine West,Früh,Käsespätzle ,109,0
+2026-11-11,Kantine West,Früh,Lachsfilet mit Dillsoße,81,0
+2026-11-11,Kantine West,Spät,Spaghetti Bolognese,102,0
+2026-11-11,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,92,0
+2026-11-11,Kantine West,Spät,Lachsfilet mit Dillsoße,71,0
+2026-11-11,Kantine West,Spät,Linseneintopf,47,0
+2026-11-11,Kantine West,Nacht,Lachsfilet mit Dillsoße,23,0
+2026-11-11,Kantine West,Nacht,Pizza Margherita,29,0
+2026-11-11,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,39,0
+2026-11-11,Kantine West,Nacht,Kaesespaetzle,35,0
+2026-11-12,Kantine Ost,Früh,Currywurst mit Pommes,141,1
+2026-11-12,Kantine Ost,Früh,Pizza Margherita,102,0
+2026-11-12,Kantine Ost,Früh,Käsespätzle,95,0
+2026-11-12,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,78,0
+2026-11-12,Kantine Ost,Spät,Spaghetti Bolognese,106,0
+2026-11-12,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,83,0
+2026-11-12,Kantine Ost,Spät,Linseneintopf,53,0
+2026-11-12,Kantine Ost,Spät,Käsespätzle ,97,0
+2026-11-12,Kantine Ost,Nacht,Gemüsecurry mit Reis,29,0
+2026-11-12,Kantine Ost,Nacht,Linseneintopf,23,0
+2026-11-12,Kantine Ost,Nacht,Pizza Margherita,38,0
+2026-11-12,Kantine Ost,Nacht,Spaghetti bolognese,52,0
+2026-11-12,Kantine West,Früh,Käsespätzle,106,1
+2026-11-12,Kantine West,Früh,Hähnchengeschnetzeltes mit Reis,82,0
+2026-11-12,Kantine West,Früh,Pizza Margherita,92,0
+2026-11-12,Kantine West,Früh,Lachsfilet mit Dillsoße,67,0
+2026-11-12,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,88,0
+2026-11-12,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,88,0
+2026-11-12,Kantine West,Spät,Pizza Margherita,93,0
+2026-11-12,Kantine West,Spät,Lachsfilet mit Dillsoße,63,0
+2026-11-12,Kantine West,Nacht,Pizza Margherita,32,0
+2026-11-12,Kantine West,Nacht,Hähnchengeschnetzeltes mit Reis,31,0
+2026-11-12,Kantine West,Nacht,Linseneintopf,15,0
+2026-11-12,Kantine West,Nacht,Currywurst mit Pommes,47,0
+2026-11-13,Kantine Ost,Früh,Pizza Margherita,97,0
+2026-11-13,Kantine Ost,Früh,Lachsfilet mit Dillsoße,56,0
+2026-11-13,Kantine Ost,Früh,Spaghetti Bolognese,104,0
+2026-11-13,Kantine Ost,Früh,Linseneintopf,45,0
+2026-11-13,Kantine Ost,Spät,Currywurst mit Pommes,87,0
+2026-11-13,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,66,0
+2026-11-13,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,69,0
+2026-11-13,Kantine Ost,Spät,Pizza Margherita,56,0
+2026-11-13,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,28,0
+2026-11-13,Kantine Ost,Nacht,Gemüsecurry mit Reis,24,0
+2026-11-13,Kantine Ost,Nacht,Käsespätzle,32,0
+2026-11-13,Kantine Ost,Nacht,Pizza Margherita,32,0
+2026-11-13,Kantine West,Früh,Currywurst m. Pommes,71,0
+2026-11-13,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,62,0
+2026-11-13,Kantine West,Früh,Spaghetti Bolognese ,83,0
+2026-11-13,Kantine West,Früh,Lachsfilet mit Dillsoße,38,0
+2026-11-13,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,57,0
+2026-11-13,Kantine West,Spät,Lachsfilet mit Dillsoße,39,0
+2026-11-13,Kantine West,Spät,Pizza Margherita,55,0
+2026-11-13,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,63,0
+2026-11-13,Kantine West,Nacht,Pizza Margherita,21,0
+2026-11-13,Kantine West,Nacht,currywurst mit pommes,27,0
+2026-11-13,Kantine West,Nacht,Spaghetti Bolognese,22,0
+2026-11-13,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,18,0
+2026-11-16,Kantine Ost,Früh,Currywurst mit Pommes,161,0
+2026-11-16,Kantine Ost,Früh,Pizza Margherita,120,0
+2026-11-16,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,93,0
+2026-11-16,Kantine Ost,Früh,Gemüsecurry mit Reis,83,1
+2026-11-16,Kantine Ost,Spät,Linseneintopf,69,0
+2026-11-16,Kantine Ost,Spät,Gemüsecurry mit Reis,96,0
+2026-11-16,Kantine Ost,Spät,Lachsfilet mit Dillsoße,97,0
+2026-11-16,Kantine Ost,Spät,Hähnchen-Geschnetzeltes mit Reis,144,1
+2026-11-16,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,29,0
+2026-11-16,Kantine Ost,Nacht,Käsespätzle,44,0
+2026-11-16,Kantine Ost,Nacht,Currywurst mit Pommes,51,0
+2026-11-16,Kantine Ost,Nacht,Gemüsecurry mit Reis,32,1
+2026-11-16,Kantine West,Früh,Linseneintopf,47,1
+2026-11-16,Kantine West,Früh,Pizza Margherita,88,0
+2026-11-16,Kantine West,Früh,Currywurst mit Pommes,120,0
+2026-11-16,Kantine West,Früh,Spaghetti Bolognese,105,0
+2026-11-16,Kantine West,Spät,Pizza Margherita,90,0
+2026-11-16,Kantine West,Spät,Käsespätzle,83,0
+2026-11-16,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,86,0
+2026-11-16,Kantine West,Spät,Lachsfilet mit Dillsoße,58,0
+2026-11-16,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,33,1
+2026-11-16,Kantine West,Nacht,Käsespätzle,40,0
+2026-11-16,Kantine West,Nacht,Linseneintopf,17,0
+2026-11-16,Kantine West,Nacht,Currywurst mit Pommes,43,0
+2026-11-17,Kantine Ost,Früh,Spaghetti Bolognese,157,0
+2026-11-17,Kantine Ost,Früh,Lachsfilet mit Dillsoße,97,1
+2026-11-17,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,117,0
+2026-11-17,Kantine Ost,Früh,Linseneintopf,62,0
+2026-11-17,Kantine Ost,Spät,Käsespätzle,81,0
+2026-11-17,Kantine Ost,Spät,Spaghetti Bolognese,117,1
+2026-11-17,Kantine Ost,Spät,Currywurst mit Pommes,112,0
+2026-11-17,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,105,1
+2026-11-17,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,33,1
+2026-11-17,Kantine Ost,Nacht,Gemüsecurry mit Reis,34,1
+2026-11-17,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,46,0
+2026-11-17,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,45,1
+2026-11-17,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,122,0
+2026-11-17,Kantine West,Früh,Gemüsecurry mit Reis,62,0
+2026-11-17,Kantine West,Früh,Pizza Margherita,103,1
+2026-11-17,Kantine West,Früh,Käsespätzle,99,1
+2026-11-17,Kantine West,Spät,Linseneintopf,42,0
+2026-11-17,Kantine West,Spät,Pizza Margherita,82,1
+2026-11-17,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,93,0
+2026-11-17,Kantine West,Spät,Currywurst mit Pommes,112,0
+2026-11-17,Kantine West,Nacht,Käsespätzle,33,0
+2026-11-17,Kantine West,Nacht,Linseneintopf,18,0
+2026-11-17,Kantine West,Nacht,Spaghetti Bolognese,44,1
+2026-11-17,Kantine West,Nacht,Pizza Margherita,35,1
+2026-11-18,Kantine Ost,Früh,Linseneintopf,47,0
+2026-11-18,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,110,0
+2026-11-18,Kantine Ost,Früh,Currywurst mit Pommes,122,0
+2026-11-18,Kantine Ost,Früh,Spaghetti Bolognese,131,0
+2026-11-18,Kantine Ost,Spät,Spaghetti Bolognese,142,0
+2026-11-18,Kantine Ost,Spät,Gemüsecurry mit Reis,70,0
+2026-11-18,Kantine Ost,Spät,Lachsfilet mit Dillsoße,75,1
+2026-11-18,Kantine Ost,Spät,Pizza Margherita,90,0
+2026-11-18,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,33,0
+2026-11-18,Kantine Ost,Nacht,Pizza Margherita,42,0
+2026-11-18,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,28,0
+2026-11-18,Kantine Ost,Nacht,Spaghetti Bolognese,46,0
+2026-11-18,Kantine West,Früh,Gemüsecurry mit Reis,93,1
+2026-11-18,Kantine West,Früh,Linseneintopf,69,1
+2026-11-18,Kantine West,Früh,Lachsfilet mit Dillsoße,86,0
+2026-11-18,Kantine West,Früh,Pizza Margherita,127,0
+2026-11-18,Kantine West,Spät,Linseneintopf,45,0
+2026-11-18,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,96,1
+2026-11-18,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,115,0
+2026-11-18,Kantine West,Spät,Lachsfilet mit Dillsoße,67,0
+2026-11-18,Kantine West,Nacht,Pizza Margherita,38,1
+2026-11-18,Kantine West,Nacht,Käsespätzle,42,0
+2026-11-18,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,34,0
+2026-11-18,Kantine West,Nacht,Linseneintopf,20,1
+2026-11-19,Kantine Ost,Früh,Käsespätzle,125,0
+2026-11-19,Kantine Ost,Früh,Spaghetti Bolognese,150,0
+2026-11-19,Kantine Ost,Früh,Lachsfilet mit Dillsoße,83,0
+2026-11-19,Kantine Ost,Früh,Linseneintopf,53,0
+2026-11-19,Kantine Ost,Spät,Käsespätzle,90,0
+2026-11-19,Kantine Ost,Spät,Currywurst mit Pommes,125,0
+2026-11-19,Kantine Ost,Spät,Pizza Margherita,94,0
+2026-11-19,Kantine Ost,Spät,Lachsfilet mit Dillsoße,68,0
+2026-11-19,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,29,0
+2026-11-19,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,41,0
+2026-11-19,Kantine Ost,Nacht,Currywurst mit Pommes,63,0
+2026-11-19,Kantine Ost,Nacht,Linseneintopf,23,0
+2026-11-19,Kantine West,Früh,Pizza Margherita,89,0
+2026-11-19,Kantine West,Früh,Käsespätzle,98,0
+2026-11-19,Kantine West,Früh,Linseneintopf,63,1
+2026-11-19,Kantine West,Früh,Lachsfilet mit Dillsoße,75,0
+2026-11-19,Kantine West,Spät,Currywurst mit Pommes,128,0
+2026-11-19,Kantine West,Spät,Pizza Margherita,83,0
+2026-11-19,Kantine West,Spät,Linseneintopf,51,0
+2026-11-19,Kantine West,Spät,Gemüsecurry mit Reis,60,0
+2026-11-19,Kantine West,Nacht,Linseneintopf,19,0
+2026-11-19,Kantine West,Nacht,Pizza Margherita,33,0
+2026-11-19,Kantine West,Nacht,Wiener Schnitzel m. Kartoffelsalat,43,0
+2026-11-19,Kantine West,Nacht,Gemüsecurry mit Reis,23,0
+2026-11-20,Kantine Ost,Früh,Lachsfilet mit Dillsoße,64,0
+2026-11-20,Kantine Ost,Früh,Gemüsecurry mit Reis,59,0
+2026-11-20,Kantine Ost,Früh,Käsespätzle,102,0
+2026-11-20,Kantine Ost,Früh,Pizza Margherita,86,0
+2026-11-20,Kantine Ost,Spät,Spaghetti Bolognese,70,0
+2026-11-20,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,64,0
+2026-11-20,Kantine Ost,Spät,Käsespätzle,58,0
+2026-11-20,Kantine Ost,Spät,Hähnchengeschnetzeltes mit Reis,56,0
+2026-11-20,Kantine Ost,Nacht,Linseneintopf,19,0
+2026-11-20,Kantine Ost,Nacht,Gemüsecurry mit Reis,27,0
+2026-11-20,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,21,0
+2026-11-20,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,40,0
+2026-11-20,Kantine West,Früh,Linseneintopf,38,0
+2026-11-20,Kantine West,Früh,Currywurst mit Pommes,96,0
+2026-11-20,Kantine West,Früh,Lachsfilet mit Dillsoße,55,0
+2026-11-20,Kantine West,Früh,Gemüsecurry mit Reis,62,0
+2026-11-20,Kantine West,Spät,Lachsfilet mit Dillsoße,48,0
+2026-11-20,Kantine West,Spät,Linseneintopf,33,0
+2026-11-20,Kantine West,Spät,Currywurst mit Pommes,95,0
+2026-11-20,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,71,0
+2026-11-20,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,23,0
+2026-11-20,Kantine West,Nacht,Käsespätzle,24,0
+2026-11-20,Kantine West,Nacht,Gemüsecurry mit Reis,14,0
+2026-11-20,Kantine West,Nacht,Currywurst mit Pommes,33,0
+2026-11-23,Kantine Ost,Früh,Käsespätzle,132,1
+2026-11-23,Kantine Ost,Früh,Wiener Schnitzel m. Kartoffelsalat,131,0
+2026-11-23,Kantine Ost,Früh,Lachsfilet mit Dillsoße,79,0
+2026-11-23,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,108,0
+2026-11-23,Kantine Ost,Spät,Spaghetti Bolognese,118,1
+2026-11-23,Kantine Ost,Spät,Gemüsecurry mit Reis,66,1
+2026-11-23,Kantine Ost,Spät,Currywurst mit Pommes,135,1
+2026-11-23,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,109,0
+2026-11-23,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,46,1
+2026-11-23,Kantine Ost,Nacht,Linseneintopf,23,1
+2026-11-23,Kantine Ost,Nacht,Pizza Margherita,45,1
+2026-11-23,Kantine Ost,Nacht,Currywurst m. Pommes,50,0
+2026-11-23,Kantine West,Früh,Pizza Margherita,87,1
+2026-11-23,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,84,1
+2026-11-23,Kantine West,Früh,Currywurst mit Pommes,110,0
+2026-11-23,Kantine West,Früh,Käsespätzle,103,1
+2026-11-23,Kantine West,Spät,Spaghetti Bolognese,91,0
+2026-11-23,Kantine West,Spät,Pizza Margherita,70,0
+2026-11-23,Kantine West,Spät,Kaesespaetzle,82,1
+2026-11-23,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,80,0
+2026-11-23,Kantine West,Nacht,Gemüsecurry mit Reis,28,1
+2026-11-23,Kantine West,Nacht,Lachsfilet mit Dillsoße,26,1
+2026-11-23,Kantine West,Nacht,Wiener Schnitzel m. Kartoffelsalat,48,1
+2026-11-23,Kantine West,Nacht,Käsespätzle,38,0
+2026-11-24,Kantine Ost,Früh,currywurst mit pommes,155,1
+2026-11-24,Kantine Ost,Früh,Pizza Margherita,101,0
+2026-11-24,Kantine Ost,Früh,Lachsfilet mit Dillsoße,70,0
+2026-11-24,Kantine Ost,Früh,Hähnchengeschnetzeltes mit Reis,96,0
+2026-11-24,Kantine Ost,Spät,Currywurst mit Pommes,153,0
+2026-11-24,Kantine Ost,Spät,Gemüsecurry mit Reis,81,0
+2026-11-24,Kantine Ost,Spät,Pizza Margherita,106,1
+2026-11-24,Kantine Ost,Spät,Lachsfilet mit Dillsoße,80,0
+2026-11-24,Kantine Ost,Nacht,Linseneintopf,22,0
+2026-11-24,Kantine Ost,Nacht,Pizza Margherita,39,1
+2026-11-24,Kantine Ost,Nacht,Currywurst mit Pommes,48,0
+2026-11-24,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,41,0
+2026-11-24,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,91,1
+2026-11-24,Kantine West,Früh,Pizza Margherita,101,0
+2026-11-24,Kantine West,Früh,Spaghetti Bolognese,114,0
+2026-11-24,Kantine West,Früh,Lachsfilet mit Dillsoße,69,1
+2026-11-24,Kantine West,Spät,Lachsfilet mit Dillsoße,55,0
+2026-11-24,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,86,0
+2026-11-24,Kantine West,Spät,Käsespätzle,92,1
+2026-11-24,Kantine West,Spät,Currywurst mit Pommes,115,0
+2026-11-24,Kantine West,Nacht,Wiener Schnitzel mit Kartoffelsalat,32,0
+2026-11-24,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,26,0
+2026-11-24,Kantine West,Nacht,Spaghetti Bolognese,35,0
+2026-11-24,Kantine West,Nacht,Käsespätzle,32,1
+2026-11-25,Kantine Ost,Früh,Gemüsecurry mit Reis,100,0
+2026-11-25,Kantine Ost,Früh,Lachsfilet mit Dillsoße,93,1
+2026-11-25,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,116,0
+2026-11-25,Kantine Ost,Früh,Käsespätzle,139,0
+2026-11-25,Kantine Ost,Spät,Linseneintopf,54,0
+2026-11-25,Kantine Ost,Spät,Lachsfilet mit Dillsoße,75,0
+2026-11-25,Kantine Ost,Spät,Spaghetti Bolognese,126,0
+2026-11-25,Kantine Ost,Spät,Käsespätzle ,122,0
+2026-11-25,Kantine Ost,Nacht,Linseneintopf,24,1
+2026-11-25,Kantine Ost,Nacht,Gemüsecurry mit Reis,28,0
+2026-11-25,Kantine Ost,Nacht,Spaghetti Bolognese,51,0
+2026-11-25,Kantine Ost,Nacht,Käsespätzle,39,0
+2026-11-25,Kantine West,Früh,Lachsfilet mit Dillsoße,69,0
+2026-11-25,Kantine West,Früh,Hähnchen-Geschnetzeltes mit Reis,79,0
+2026-11-25,Kantine West,Früh,Currywurst mit Pommes,144,0
+2026-11-25,Kantine West,Früh,Gemüsecurry mit Reis,74,1
+2026-11-25,Kantine West,Spät,Hähnchen-Geschnetzeltes mit Reis,91,0
+2026-11-25,Kantine West,Spät,Linseneintopf,60,0
+2026-11-25,Kantine West,Spät,Gemüsecurry mit Reis,90,1
+2026-11-25,Kantine West,Spät,Lachsfilet mit Dillsoße,72,0
+2026-11-25,Kantine West,Nacht,Gemüsecurry mit Reis,26,0
+2026-11-25,Kantine West,Nacht,Käsespätzle,35,1
+2026-11-25,Kantine West,Nacht,Spaghetti Bolognese,42,1
+2026-11-25,Kantine West,Nacht,Pizza Margherita,35,0
+2026-11-26,Kantine Ost,Früh,Gemüsecurry mit Reis,79,0
+2026-11-26,Kantine Ost,Früh,Linseneintopf,64,0
+2026-11-26,Kantine Ost,Früh,Currywurst mit Pommes,176,0
+2026-11-26,Kantine Ost,Früh,Pizza Margherita,116,0
+2026-11-26,Kantine Ost,Spät,Linseneintopf,47,0
+2026-11-26,Kantine Ost,Spät,Currywurst mit Pommes,106,0
+2026-11-26,Kantine Ost,Spät,Wiener Schnitzel m. Kartoffelsalat,97,0
+2026-11-26,Kantine Ost,Spät,Spaghetti Bolognese,111,0
+2026-11-26,Kantine Ost,Nacht,Käsespätzle,41,0
+2026-11-26,Kantine Ost,Nacht,Gemüsecurry mit Reis,24,0
+2026-11-26,Kantine Ost,Nacht,Wiener Schnitzel mit Kartoffelsalat,48,0
+2026-11-26,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,38,0
+2026-11-26,Kantine West,Früh,Currywurst mit Pommes,90,0
+2026-11-26,Kantine West,Früh,Wiener Schnitzel mit Kartoffelsalat,92,0
+2026-11-26,Kantine West,Früh,Käsespätzle,79,0
+2026-11-26,Kantine West,Früh,Spaghetti Bolognese,101,0
+2026-11-26,Kantine West,Spät,Lachsfilet mit Dillsoße,55,0
+2026-11-26,Kantine West,Spät,Linseneintopf,50,0
+2026-11-26,Kantine West,Spät,Spaghetti bolognese,122,0
+2026-11-26,Kantine West,Spät,Pizza Margherita,91,0
+2026-11-26,Kantine West,Nacht,Linseneintopf,16,0
+2026-11-26,Kantine West,Nacht,Pizza Margherita,39,0
+2026-11-26,Kantine West,Nacht,Lachsfilet mit Dillsoße,25,0
+2026-11-26,Kantine West,Nacht,Spaghetti Bolognese,46,0
+2026-11-27,Kantine Ost,Früh,Hähnchen-Geschnetzeltes mit Reis,66,0
+2026-11-27,Kantine Ost,Früh,Wiener Schnitzel m. Kartoffelsalat,96,0
+2026-11-27,Kantine Ost,Früh,Gemüsecurry mit Reis,57,0
+2026-11-27,Kantine Ost,Früh,Spaghetti Bolognese ,102,0
+2026-11-27,Kantine Ost,Spät,Wiener Schnitzel mit Kartoffelsalat,88,0
+2026-11-27,Kantine Ost,Spät,Linseneintopf,40,0
+2026-11-27,Kantine Ost,Spät,Pizza Margherita,75,0
+2026-11-27,Kantine Ost,Spät,Currywurst mit Pommes,101,0
+2026-11-27,Kantine Ost,Nacht,Käsespätzle,36,0
+2026-11-27,Kantine Ost,Nacht,Linseneintopf,19,0
+2026-11-27,Kantine Ost,Nacht,Hähnchen-Geschnetzeltes mit Reis,33,0
+2026-11-27,Kantine Ost,Nacht,Lachsfilet mit Dillsoße,23,0
+2026-11-27,Kantine West,Früh,Lachsfilet mit Dillsoße,52,0
+2026-11-27,Kantine West,Früh,Currywurst mit Pommes,85,0
+2026-11-27,Kantine West,Früh,Kaesespaetzle,63,0
+2026-11-27,Kantine West,Früh,Gemüsecurry mit Reis,43,0
+2026-11-27,Kantine West,Spät,Wiener Schnitzel mit Kartoffelsalat,56,0
+2026-11-27,Kantine West,Spät,Spaghetti Bolognese,66,0
+2026-11-27,Kantine West,Spät,Currywurst mit Pommes,59,0
+2026-11-27,Kantine West,Spät,Hähnchengeschnetzeltes mit Reis,43,0
+2026-11-27,Kantine West,Nacht,Lachsfilet mit Dillsoße,19,0
+2026-11-27,Kantine West,Nacht,Gemüsecurry mit Reis,18,0
+2026-11-27,Kantine West,Nacht,Spaghetti Bolognese,29,0
+2026-11-27,Kantine West,Nacht,Hähnchen-Geschnetzeltes mit Reis,26,0
+2026-09-15,Kantine Ost,Früh,Currywurst mit Pommes,-5,0
+2026-09-16,Kantine West,Spät,Käsespätzle,,0
+2026-10-12,Kantine Süd,Früh,Linseneintopf,80,0

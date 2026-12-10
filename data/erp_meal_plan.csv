@@ -1,0 +1,1455 @@
+Datum;Kantine;Schicht;Gericht;Kategorie;Geplante_Portionen;Kosten_pro_Portion
+17.11.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;105;3,20
+23.11.2026;Kantine Ost;Spät;Spaghetti bolognese;Pasta;118;1,70
+21.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;25;1,10
+22.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;98;2,60
+15.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;102;1,40
+06.10.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;179;1,70
+16.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;64;3,80
+24.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;57;3,80
+30.10.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;44;1,70
+19.11.2026;Kantine West;Früh;Kaesespaetzle;Vegetarisch;122;1,60
+11.11.2026;Kantine West;Früh;Linseneintopf;Vegan;62;1,10
+28.09.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;47;1,60
+20.11.2026;Kantine West;Spät;Linseneintopf;Vegan;47;1,10
+02.11.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;126;1,70
+08.09.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;48;3,20
+07.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;77;3,80
+23.09.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;112;2,60
+06.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;111;1,40
+24.11.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;116;1,40
+02.11.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;130;3,20
+02.10.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;49;2,60
+17.09.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;143;1,60
+29.09.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;37;2,60
+22.09.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;116;1,70
+21.09.2026;Kantine West;Spät;Käsespätzle ;Vegetarisch;78;1,60
+24.11.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;54;2,10
+30.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;72;3,80
+24.09.2026;Kantine Ost;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;100;2,60
+21.09.2026;Kantine Ost;Früh;Currywurst m. Pommes;Fleisch;130;2,10
+20.10.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;79;1,50
+25.09.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;85;3,80
+23.10.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;41;1,60
+27.11.2026;Kantine Ost;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;146;3,20
+24.11.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;52;3,20
+13.10.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;134;1,70
+15.09.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;87;1,40
+16.10.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;124;3,20
+09.10.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;30;1,50
+24.09.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;108;1,40
+16.09.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;127;2,10
+06.10.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;39;2,10
+21.09.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;99;2,60
+10.09.2026;Kantine West;Nacht;Linseneintopf;Vegan;22;1,10
+14.09.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;50;3,20
+09.10.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;114;1,70
+24.09.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;91;2,60
+01.10.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;52;3,20
+25.09.2026;Kantine West;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;133;3,20
+30.10.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;115;1,60
+08.10.2026;Kantine West;Spät;currywurst mit pommes;Fleisch;109;2,10
+29.10.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;118;1,70
+23.09.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;30;3,80
+22.10.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;49;1,70
+05.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;93;1,50
+21.10.2026;Kantine West;Früh;Spaghetti bolognese;Pasta;113;1,70
+21.10.2026;Kantine Ost;Spät;Spaghetti Bolognese ;Pasta;141;1,70
+10.09.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;117;3,20
+11.09.2026;Kantine Ost;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;140;2,60
+16.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;100;1,40
+18.09.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;76;
+13.11.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;40;1,70
+05.10.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;83;2,60
+16.11.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;172;2,10
+02.11.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;44;1,70
+09.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;22;
+24.09.2026;Kantine Ost;Spät;Spaghetti bolognese;Pasta;138;1,70
+15.09.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;96;3,20
+12.11.2026;Kantine Ost;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;107;2,60
+28.10.2026;Kantine West;Spät;Spaghetti bolognese;Pasta;124;1,70
+01.10.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;73;3,80
+06.10.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;128;1,50
+15.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;33;1,40
+28.09.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;36;1,50
+18.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;20;1,10
+08.09.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;111;1,40
+25.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;34;1,50
+02.11.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;112;1,70
+22.09.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;109;3,20
+08.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;122;2,60
+07.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;41;1,40
+02.10.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;119;1,70
+25.09.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;137;2,10
+14.10.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;116;2,10
+18.09.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;37;2,60
+23.09.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;128;3,20
+13.11.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;31;1,40
+21.10.2026;Kantine Ost;Nacht;Kaesespaetzle;Vegetarisch;52;1,60
+19.10.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;45;3,20
+16.09.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;134;1,60
+16.09.2026;Kantine West;Nacht;Linseneintopf;Vegan;20;1,10
+19.11.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;49;
+14.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;76;1,50
+26.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;72;1,10
+18.09.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;44;1,70
+24.09.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;128;3,20
+07.10.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;36;3,20
+03.11.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;96;3,80
+18.11.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;146;1,70
+26.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;74;3,80
+20.11.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;91;1,50
+27.11.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;158;1,70
+27.11.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;108;1,60
+28.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;99;1,40
+13.10.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;30;3,80
+07.09.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;53;1,70
+23.10.2026;Kantine West;Spät;Linseneintopf;Vegan;57;
+29.10.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;101;1,60
+18.09.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;137;2,10
+23.09.2026;Kantine West;Früh;Linseneintopf;Vegan;55;1,10
+21.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;41;1,40
+26.11.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;41;1,40
+21.10.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;76;3,80
+25.11.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;95;2,60
+08.10.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;144;1,60
+17.11.2026;Kantine West;Spät;currywurst mit pommes;Fleisch;126;2,10
+25.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;93;3,80
+23.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;24;3,80
+02.11.2026;Kantine West;Spät;Linseneintopf;Vegan;53;1,10
+25.09.2026;Kantine West;Früh;Linseneintopf;Vegan;54;1,10
+06.11.2026;Kantine West;Früh;Currywurst m. Pommes;Fleisch;126;2,10
+11.11.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;143;1,70
+26.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;43;1,40
+25.09.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;44;1,70
+23.11.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;99;3,20
+05.10.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;111;2,60
+10.11.2026;Kantine West;Spät;Linseneintopf;Vegan;53;1,10
+12.11.2026;Kantine West;Nacht;currywurst mit pommes;Fleisch;49;2,10
+05.10.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;161;2,10
+29.10.2026;Kantine Ost;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;113;2,60
+16.10.2026;Kantine Ost;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;130;3,20
+25.11.2026;Kantine West;Nacht;Spaghetti bolognese;Pasta;42;1,70
+05.11.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;89;2,60
+24.11.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;89;2,60
+20.10.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;39;3,20
+09.09.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;40;1,50
+15.09.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;41;
+10.11.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;119;3,20
+10.09.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;152;2,10
+01.10.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;111;3,20
+08.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;42;1,40
+22.09.2026;Kantine Ost;Spät;currywurst mit pommes;Fleisch;145;2,10
+28.10.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;86;
+08.09.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;45;2,10
+30.10.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;34;2,60
+15.10.2026;Kantine Ost;Spät;currywurst mit pommes;Fleisch;135;2,10
+25.11.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;132;1,60
+24.09.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;33;1,60
+27.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;87;1,40
+09.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;95;1,50
+24.09.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;123;2,10
+27.11.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;37;2,60
+22.09.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;142;1,70
+20.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;56;2,10
+11.09.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;104;1,60
+01.10.2026;Kantine West;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;37;2,60
+23.10.2026;Kantine West;Früh;Linseneintopf;Vegan;68;1,10
+28.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;58;3,80
+21.09.2026;Kantine West;Nacht;Linseneintopf;Vegan;19;1,10
+23.10.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;86;1,50
+09.10.2026;Kantine West;Nacht;Linseneintopf;Vegan;21;1,10
+11.09.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;38;1,60
+15.10.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;101;2,60
+24.09.2026;Kantine West;Spät;Linseneintopf;Vegan;53;1,10
+12.10.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;161;2,10
+19.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;27;1,10
+25.11.2026;Kantine Ost;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;130;2,60
+28.10.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;43;2,60
+17.09.2026;Kantine West;Früh;Currywurst m. Pommes;Fleisch;142;
+02.10.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;135;2,10
+26.10.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;118;1,60
+07.09.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;44;2,10
+09.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;35;1,50
+17.09.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;102;2,60
+14.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;33;1,40
+25.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;103;
+04.11.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;35;2,60
+27.11.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;110;2,10
+18.11.2026;Kantine West;Früh;Linseneintopf;Vegan;69;1,10
+18.09.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;131;1,70
+29.09.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;107;1,60
+28.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;65;1,50
+26.11.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;138;2,10
+29.10.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;140;2,10
+27.11.2026;Kantine Ost;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;49;2,60
+22.10.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;32;1,50
+28.10.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;53;1,60
+17.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;33;3,80
+13.11.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;102;1,40
+08.09.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;174;3,20
+17.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;103;1,40
+07.09.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;134;1,60
+30.10.2026;Kantine West;Früh;Linseneintopf;Vegan;59;1,10
+03.11.2026;Kantine Ost;Spät;Linseneintopf;Vegan;74;1,10
+06.11.2026;Kantine West;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;45;3,20
+23.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;87;1,40
+10.11.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;102;2,60
+17.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;39;2,60
+06.10.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;129;1,70
+15.09.2026;Kantine West;Früh;Linseneintopf;Vegan;63;
+09.09.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;97;
+20.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;92;1,40
+11.11.2026;Kantine West;Spät;Linseneintopf;Vegan;55;1,10
+03.11.2026;Kantine West;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;43;3,20
+05.10.2026;Kantine West;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;101;3,20
+07.09.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;32;1,60
+26.11.2026;Kantine Ost;Spät;Linseneintopf;Vegan;51;1,10
+16.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;114;2,60
+26.10.2026;Kantine Ost;Spät;Linseneintopf;Vegan;76;1,10
+19.10.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;99;1,60
+20.11.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;132;1,40
+17.09.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;50;3,20
+12.11.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;114;1,40
+14.09.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;93;3,80
+09.10.2026;Kantine West;Spät;Linseneintopf;Vegan;43;1,10
+13.10.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;68;3,80
+10.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;106;1,40
+23.09.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;88;
+21.10.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;44;2,10
+02.10.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;40;1,60
+21.09.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;130;1,70
+26.10.2026;Kantine Ost;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;106;2,60
+18.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;146;1,40
+20.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;70;3,80
+08.09.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;70;3,80
+23.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;90;1,50
+09.11.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;41;2,60
+01.10.2026;Kantine West;Nacht;Linseneintopf;Vegan;23;1,10
+09.09.2026;Kantine West;Spät;Linseneintopf;Vegan;47;1,10
+03.11.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;28;1,50
+17.09.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;95;1,50
+30.09.2026;Kantine West;Spät;Linseneintopf;Vegan;48;1,10
+24.09.2026;Kantine West;Nacht;Linseneintopf;Vegan;18;1,10
+22.10.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;113;3,20
+11.09.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;109;2,60
+01.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;84;3,80
+11.11.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;98;2,60
+30.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;109;1,40
+04.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;100;1,50
+20.11.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;109;1,60
+18.11.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;93;1,50
+17.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;94;1,50
+13.10.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;37;2,60
+25.09.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;86;3,80
+29.09.2026;Kantine West;Früh;Linseneintopf;Vegan;53;1,10
+10.09.2026;Kantine West;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;104;2,60
+04.11.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;55;1,70
+22.09.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;46;1,70
+10.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;94;1,40
+04.11.2026;Kantine West;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;38;3,20
+17.11.2026;Kantine West;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;107;3,20
+22.09.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;73;1,40
+06.11.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;121;1,70
+10.11.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;131;1,70
+16.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;89;1,50
+28.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;140;1,40
+20.10.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;144;2,10
+06.11.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;51;3,20
+11.09.2026;Kantine Ost;Früh;Linseneintopf;Vegan;75;1,10
+09.11.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;75;1,50
+03.11.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;51;1,40
+05.11.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;26;3,80
+09.09.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;85;2,60
+22.09.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;144;1,60
+07.10.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;130;1,60
+16.11.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;57;2,10
+13.10.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;36;1,60
+06.11.2026;Kantine West;Früh;Kaesespaetzle;Vegetarisch;105;1,60
+15.10.2026;Kantine West;Spät;Kaesespaetzle;Vegetarisch;96;1,60
+10.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;82;1,10
+23.09.2026;Kantine Ost;Früh;Linseneintopf;Vegan;75;1,10
+29.09.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;37;3,80
+14.09.2026;Kantine West;Früh;Linseneintopf;Vegan;54;1,10
+14.09.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;35;3,20
+20.10.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;112;1,60
+09.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;111;3,80
+16.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;20;1,10
+27.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;58;2,10
+09.10.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;101;1,60
+06.11.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;98;2,60
+09.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;48;
+12.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;96;2,60
+12.10.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;37;1,70
+27.10.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;103;1,60
+16.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;31;3,80
+25.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;88;3,80
+25.09.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;21;3,80
+30.09.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;27;2,60
+09.11.2026;Kantine West;Nacht;Spaghetti bolognese;Pasta;55;1,70
+18.09.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;87;1,50
+07.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;81;3,80
+26.10.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;55;3,20
+29.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;81;1,50
+28.09.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;62;2,10
+13.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;67;3,80
+16.11.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;50;1,60
+09.11.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;92;2,60
+15.09.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;39;1,70
+25.09.2026;Kantine Ost;Früh;currywurst mit pommes;Fleisch;166;2,10
+29.09.2026;Kantine Ost;Spät;Spaghetti bolognese;Pasta;144;1,70
+23.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;81;3,80
+09.11.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;48;1,40
+07.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;29;1,40
+05.11.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;73;1,50
+08.09.2026;Kantine Ost;Spät;Spaghetti bolognese;Pasta;123;1,70
+15.10.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;125;1,70
+09.09.2026;Kantine Ost;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;126;2,60
+27.10.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;32;2,60
+22.10.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;103;3,20
+15.10.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;66;3,80
+07.09.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;114;3,20
+13.11.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;28;2,60
+05.10.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;128;1,60
+10.09.2026;Kantine West;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;107;2,60
+05.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;100;2,60
+07.09.2026;Kantine Ost;Spät;Linseneintopf;Vegan;56;1,10
+12.11.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;35;1,40
+14.09.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;43;2,10
+23.11.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;128;2,10
+07.09.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;97;1,60
+20.11.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;24;1,50
+07.10.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;123;1,60
+02.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;115;2,60
+15.09.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;77;3,80
+18.09.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;132;1,70
+29.09.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;74;3,80
+26.10.2026;Kantine West;Nacht;Linseneintopf;Vegan;23;1,10
+23.11.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;135;2,10
+28.09.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;101;1,50
+12.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;32;1,40
+23.09.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;108;3,80
+14.10.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;83;2,60
+24.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;69;3,80
+18.11.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;96;2,60
+05.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;61;1,10
+16.09.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;145;1,40
+01.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;63;2,10
+14.10.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;114;1,70
+15.09.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;115;1,60
+10.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;105;1,50
+19.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;29;3,80
+29.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;94;1,50
+08.10.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;46;1,60
+15.09.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;55;2,10
+27.10.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;141;3,20
+08.10.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;71;2,60
+02.10.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;140;3,20
+21.10.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;57;1,70
+28.09.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;121;1,40
+02.10.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;162;2,10
+04.11.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;85;1,50
+09.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;85;1,10
+12.11.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;126;1,60
+01.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;95;1,40
+06.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;119;3,80
+27.11.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;79;1,50
+21.09.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;56;1,70
+04.11.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;182;1,70
+20.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;99;1,40
+14.09.2026;Kantine West;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;85;2,60
+20.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;88;3,80
+27.10.2026;Kantine West;Früh;Spaghetti bolognese;Pasta;105;1,70
+23.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;86;1,40
+26.10.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;32;1,50
+05.11.2026;Kantine Ost;Früh;currywurst mit pommes;Fleisch;181;2,10
+08.10.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;136;2,10
+22.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;102;
+15.10.2026;Kantine West;Spät;Linseneintopf;Vegan;48;1,10
+05.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;73;1,50
+15.09.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;116;1,40
+02.11.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;45;3,20
+20.11.2026;Kantine West;Früh;Linseneintopf;Vegan;65;1,10
+23.10.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;132;1,60
+30.09.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;112;1,60
+23.09.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;138;2,10
+16.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;87;1,40
+03.11.2026;Kantine West;Spät;Kaesespaetzle;Vegetarisch;100;1,60
+07.10.2026;Kantine West;Früh;Linseneintopf;Vegan;61;1,10
+28.09.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;26;1,10
+01.10.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;90;1,60
+04.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;116;
+08.10.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;83;3,20
+04.11.2026;Kantine West;Spät;Spaghetti Bolognese ;Pasta;108;1,70
+23.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;41;1,40
+01.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;23;1,10
+14.10.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;24;1,50
+02.10.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;126;1,60
+11.09.2026;Kantine West;Früh;Linseneintopf;Vegan;61;1,10
+26.11.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;120;3,20
+08.10.2026;Kantine West;Früh;Käsespätzle ;Vegetarisch;100;1,60
+20.11.2026;Kantine Ost;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;62;3,20
+16.09.2026;Kantine Ost;Nacht;Currywurst m. Pommes;Fleisch;52;2,10
+30.10.2026;Kantine West;Spät;Currywurst m. Pommes;Fleisch;117;2,10
+26.11.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;140;1,70
+26.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;120;2,60
+10.11.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;80;1,50
+07.09.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;92;2,60
+24.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;38;2,60
+21.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;23;3,80
+01.10.2026;Kantine West;Früh;Spaghetti bolognese;Pasta;136;
+25.09.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;99;
+13.11.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;125;2,10
+02.10.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;145;2,10
+13.10.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;137;1,70
+26.10.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;97;3,80
+02.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;27;1,10
+28.09.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;119;1,60
+06.10.2026;Kantine West;Nacht;Spaghetti Bolognese ;Pasta;41;1,70
+24.11.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;155;2,10
+12.10.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;115;2,60
+15.10.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;49;2,60
+24.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;84;3,80
+10.11.2026;Kantine Ost;Nacht;Spaghetti bolognese;Pasta;57;1,70
+07.09.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;98;1,40
+19.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;84;3,80
+30.09.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;34;1,60
+20.10.2026;Kantine Ost;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;46;3,20
+26.10.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;106;2,60
+11.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;34;1,50
+05.11.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;105;1,60
+26.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;21;1,10
+22.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;32;3,80
+09.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;83;1,40
+02.11.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;79;1,50
+08.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;78;1,50
+07.09.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;119;3,20
+30.10.2026;Kantine Ost;Früh;currywurst mit pommes;Fleisch;166;2,10
+09.10.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;31;1,50
+26.11.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;86;1,60
+29.09.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;141;1,70
+10.11.2026;Kantine Ost;Nacht;Käsespätzle ;Vegetarisch;42;1,60
+06.10.2026;Kantine Ost;Spät;Linseneintopf;Vegan;67;1,10
+17.11.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;45;2,60
+16.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;83;1,50
+30.09.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;44;2,10
+28.10.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;104;3,20
+01.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;127;1,40
+25.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;77;3,80
+08.10.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;31;1,50
+11.11.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;40;3,20
+19.11.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;147;1,60
+06.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;30;3,80
+18.11.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;152;1,70
+26.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;31;3,80
+20.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;121;1,40
+06.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;32;1,40
+22.09.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;29;1,50
+11.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;90;1,50
+03.11.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;109;1,60
+23.11.2026;Kantine West;Nacht;Kaesespaetzle;Vegetarisch;42;1,60
+14.09.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;131;2,10
+21.10.2026;Kantine West;Nacht;Spaghetti Bolognese ;Pasta;38;1,70
+19.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;102;1,40
+29.09.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;105;2,60
+12.10.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;114;
+22.09.2026;Kantine West;Früh;Linseneintopf;Vegan;46;1,10
+13.10.2026;Kantine West;Früh;Linseneintopf;Vegan;65;1,10
+28.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;26;1,10
+25.11.2026;Kantine West;Spät;Linseneintopf;Vegan;63;1,10
+01.10.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;132;2,10
+28.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;34;1,40
+07.10.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;109;1,60
+16.10.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;92;1,60
+16.10.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;35;1,50
+20.10.2026;Kantine West;Spät;Linseneintopf;Vegan;57;1,10
+28.10.2026;Kantine Ost;Früh;Käsespätzle ;Vegetarisch;154;1,60
+10.11.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;80;3,80
+23.10.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;128;2,60
+28.09.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;82;3,80
+30.10.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;123;3,20
+20.11.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;142;2,10
+28.09.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;98;3,20
+20.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;40;3,80
+25.11.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;36;1,40
+13.10.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;131;2,10
+09.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;80;1,50
+11.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;97;
+23.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;130;1,40
+18.11.2026;Kantine Ost;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;39;2,60
+20.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;32;1,40
+30.09.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;99;2,60
+01.10.2026;Kantine West;Früh;Spaghetti bolognese;Pasta;136;
+21.10.2026;Kantine West;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;100;3,20
+17.11.2026;Kantine West;Spät;Linseneintopf;Vegan;48;1,10
+26.11.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;52;3,20
+23.11.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;132;1,60
+16.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;110;1,50
+18.09.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;153;2,10
+14.10.2026;Kantine Ost;Spät;Currywurst m. Pommes;Fleisch;137;2,10
+21.10.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;129;2,10
+08.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;146;1,40
+18.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;74;3,80
+24.09.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;89;1,40
+14.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;25;1,10
+25.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;35;1,40
+03.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;125;2,60
+28.10.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;121;2,10
+30.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;44;2,60
+11.09.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;113;3,20
+04.11.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;45;1,70
+01.10.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;29;3,80
+14.09.2026;Kantine Ost;Nacht;Spaghetti bolognese;Pasta;55;1,70
+19.10.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;126;1,70
+12.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;69;3,80
+07.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;114;1,40
+22.09.2026;Kantine West;Früh;currywurst mit pommes;Fleisch;134;2,10
+09.10.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;159;2,10
+08.10.2026;Kantine Ost;Spät;Linseneintopf;Vegan;75;1,10
+27.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;64;3,80
+18.09.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;110;3,20
+27.11.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;31;1,50
+02.11.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;168;2,10
+23.11.2026;Kantine West;Spät;Kaesespaetzle;Vegetarisch;82;1,60
+28.09.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;40;1,60
+16.09.2026;Kantine West;Früh;Kaesespaetzle;Vegetarisch;100;1,60
+16.10.2026;Kantine West;Nacht;Linseneintopf;Vegan;20;1,10
+17.11.2026;Kantine Ost;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;57;3,20
+26.10.2026;Kantine West;Spät;Kaesespaetzle;Vegetarisch;84;1,60
+09.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;117;1,50
+13.10.2026;Kantine West;Spät;Linseneintopf;Vegan;48;1,10
+13.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;58;3,80
+29.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;83;1,50
+12.11.2026;Kantine West;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;105;2,60
+20.11.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;43;2,10
+26.11.2026;Kantine West;Spät;Linseneintopf;Vegan;58;1,10
+10.09.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;68;3,80
+13.11.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;49;1,60
+14.10.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;35;3,80
+06.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;22;1,10
+16.11.2026;Kantine Ost;Spät;Linseneintopf;Vegan;74;1,10
+11.11.2026;Kantine Ost;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;44;2,60
+19.10.2026;Kantine West;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;95;2,60
+13.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;131;1,40
+12.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;20;1,10
+04.11.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;143;1,60
+21.09.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;103;1,40
+11.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;42;2,60
+13.10.2026;Kantine West;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;109;2,60
+19.10.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;145;3,20
+21.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;102;3,80
+16.09.2026;Kantine West;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;41;3,20
+19.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;115;1,40
+02.11.2026;Kantine West;Früh;Käsespätzle ;Vegetarisch;112;1,60
+22.09.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;42;3,20
+05.10.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;52;1,60
+10.11.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;106;1,40
+22.10.2026;Kantine West;Nacht;Spaghetti bolognese;Pasta;58;1,70
+22.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;69;1,50
+11.11.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;131;1,40
+19.11.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;169;1,70
+17.11.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;101;1,60
+08.10.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;51;1,60
+06.11.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;114;1,60
+16.10.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;128;1,60
+20.10.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;149;2,10
+15.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;36;1,40
+27.11.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;53;1,60
+30.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;59;3,80
+10.09.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;115;3,20
+13.11.2026;Kantine West;Nacht;Currywurst m. Pommes;Fleisch;40;2,10
+19.11.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;40;1,40
+17.09.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;74;3,80
+09.11.2026;Kantine Ost;Spät;Käsespätzle ;Vegetarisch;135;1,60
+28.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;38;1,40
+04.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;75;3,80
+27.11.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;26;3,80
+23.11.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;58;2,10
+16.09.2026;Kantine Ost;Früh;Linseneintopf;Vegan;66;1,10
+28.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;93;1,40
+25.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;69;1,50
+16.09.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;121;1,70
+08.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;127;1,40
+23.11.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;109;1,70
+21.10.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;37;3,20
+16.11.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;100;3,80
+14.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;93;1,40
+03.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;36;3,80
+10.09.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;30;3,80
+26.10.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;37;1,50
+16.10.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;99;1,50
+02.11.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;111;2,60
+10.09.2026;Kantine Ost;Nacht;Kaesespaetzle;Vegetarisch;49;1,60
+08.09.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;92;3,80
+06.11.2026;Kantine Ost;Spät;Currywurst m. Pommes;Fleisch;145;2,10
+26.10.2026;Kantine Ost;Früh;Currywurst m. Pommes;Fleisch;151;2,10
+16.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;114;2,60
+26.11.2026;Kantine Ost;Nacht;Käsespätzle ;Vegetarisch;45;1,60
+15.10.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;25;1,50
+24.09.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;81;3,80
+25.11.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;74;1,50
+24.11.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;129;1,70
+03.11.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;135;1,40
+20.11.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;32;1,60
+20.10.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;39;2,60
+07.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;114;1,40
+24.09.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;110;1,70
+23.09.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;85;1,40
+21.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;73;1,50
+13.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;23;3,80
+13.11.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;107;3,20
+29.10.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;45;2,10
+19.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;21;
+16.09.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;94;1,60
+18.11.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;43;1,40
+27.11.2026;Kantine Ost;Spät;Linseneintopf;Vegan;56;1,10
+25.11.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;54;1,60
+24.11.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;81;3,80
+08.09.2026;Kantine Ost;Früh;Linseneintopf;Vegan;70;1,10
+10.11.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;40;2,60
+06.11.2026;Kantine West;Früh;Linseneintopf;Vegan;49;1,10
+27.11.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;67;2,60
+29.09.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;81;1,50
+14.10.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;41;3,20
+08.09.2026;Kantine West;Früh;Linseneintopf;Vegan;64;1,10
+23.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;74;1,50
+23.10.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;126;2,60
+16.10.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;31;3,80
+18.09.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;27;1,10
+14.10.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;79;1,50
+11.09.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;111;
+22.09.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;52;2,10
+08.10.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;101;1,70
+17.09.2026;Kantine Ost;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;159;3,20
+20.10.2026;Kantine West;Früh;Linseneintopf;Vegan;66;1,10
+28.10.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;121;2,60
+11.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;124;1,40
+28.10.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;105;1,60
+21.10.2026;Kantine West;Früh;Linseneintopf;Vegan;49;1,10
+28.09.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;132;1,40
+24.11.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;39;1,40
+16.11.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;98;2,60
+18.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;91;3,80
+09.10.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;31;3,80
+06.10.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;66;3,80
+02.11.2026;Kantine West;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;38;3,20
+22.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;109;1,40
+01.10.2026;Kantine West;Nacht;Spaghetti bolognese;Pasta;53;1,70
+02.10.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;38;2,60
+16.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;65;2,10
+27.11.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;49;1,70
+09.11.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;28;3,80
+13.11.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;167;1,70
+23.09.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;110;3,20
+19.10.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;84;3,80
+24.11.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;91;2,60
+13.11.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;131;1,40
+02.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;78;1,50
+04.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;95;1,50
+05.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;92;1,40
+02.11.2026;Kantine West;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;32;2,60
+21.09.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;96;2,60
+11.11.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;156;3,20
+20.10.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;30;1,50
+18.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;51;1,40
+20.10.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;143;3,20
+11.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;73;3,80
+29.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;51;2,10
+05.11.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;47;3,20
+12.11.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;89;2,60
+19.10.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;41;2,60
+17.09.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;49;2,10
+25.09.2026;Kantine West;Nacht;currywurst mit pommes;Fleisch;44;2,10
+17.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;142;2,60
+17.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;76;1,50
+21.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;111;1,40
+18.11.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;38;1,40
+03.11.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;61;1,70
+05.11.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;119;3,20
+18.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;32;3,80
+12.11.2026;Kantine Ost;Spät;Spaghetti Bolognese ;Pasta;139;1,70
+14.09.2026;Kantine Ost;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;45;2,60
+02.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;90;1,40
+06.10.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;122;3,20
+19.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;36;3,80
+06.11.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;43;1,40
+14.10.2026;Kantine Ost;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;96;2,60
+03.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;70;1,10
+16.10.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;169;1,70
+29.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;89;1,40
+17.09.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;30;1,50
+09.10.2026;Kantine West;Nacht;Kaesespaetzle;Vegetarisch;47;1,60
+29.10.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;85;3,80
+27.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;28;1,10
+30.09.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;82;1,50
+10.09.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;92;1,50
+16.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;85;3,80
+24.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;40;1,40
+25.09.2026;Kantine Ost;Spät;Käsespätzle ;Vegetarisch;134;1,60
+26.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;33;1,50
+24.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;119;2,60
+28.10.2026;Kantine Ost;Spät;Spaghetti bolognese;Pasta;145;1,70
+15.09.2026;Kantine Ost;Nacht;Kaesespaetzle;Vegetarisch;39;1,60
+17.11.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;166;1,70
+16.09.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;119;1,70
+16.11.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;98;1,60
+16.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;32;1,50
+08.10.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;65;3,80
+27.10.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;93;1,50
+04.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;69;1,10
+17.09.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;31;2,60
+12.11.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;106;1,60
+14.10.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;88;1,60
+05.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;34;1,40
+02.11.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;127;3,20
+16.11.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;33;2,60
+07.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;77;1,50
+13.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;32;1,50
+06.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;97;1,50
+09.11.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;38;1,40
+29.10.2026;Kantine West;Spät;Spaghetti Bolognese ;Pasta;109;1,70
+11.09.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;27;3,80
+28.09.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;141;1,40
+22.10.2026;Kantine Ost;Nacht;Käsespätzle ;Vegetarisch;45;1,60
+14.10.2026;Kantine Ost;Früh;Käsespätzle ;Vegetarisch;129;1,60
+06.11.2026;Kantine West;Spät;Linseneintopf;Vegan;55;1,10
+02.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;25;3,80
+11.09.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;56;2,10
+30.09.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;30;1,50
+23.09.2026;Kantine West;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;121;3,20
+07.10.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;128;3,20
+26.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;77;3,80
+16.09.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;49;2,10
+14.10.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;98;1,70
+14.10.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;44;2,60
+10.11.2026;Kantine Ost;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;49;3,20
+11.11.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;130;
+16.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;40;1,40
+08.09.2026;Kantine Ost;Nacht;Spaghetti Bolognese ;Pasta;48;1,70
+12.10.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;41;2,10
+11.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;77;1,10
+14.09.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;28;2,60
+19.11.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;134;2,10
+15.09.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;105;1,40
+23.11.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;84;2,60
+14.10.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;78;2,60
+05.11.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;58;2,10
+05.10.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;42;3,20
+09.09.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;26;1,10
+25.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;88;3,80
+11.11.2026;Kantine Ost;Spät;Linseneintopf;Vegan;58;1,10
+15.09.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;76;3,80
+27.10.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;26;1,50
+22.10.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;114;1,60
+05.11.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;58;2,10
+22.10.2026;Kantine Ost;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;48;3,20
+04.11.2026;Kantine West;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;83;2,60
+13.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;91;1,40
+15.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;104;3,80
+29.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;22;3,80
+21.10.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;164;1,60
+08.09.2026;Kantine West;Spät;Spaghetti bolognese;Pasta;122;1,70
+19.10.2026;Kantine West;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;50;3,20
+29.09.2026;Kantine Ost;Früh;currywurst mit pommes;Fleisch;162;2,10
+18.09.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;37;1,50
+03.11.2026;Kantine West;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;96;2,60
+21.10.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;32;
+21.10.2026;Kantine West;Spät;Spaghetti bolognese;Pasta;112;1,70
+16.11.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;144;2,60
+16.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;109;1,40
+06.10.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;32;1,60
+05.11.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;42;2,60
+23.09.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;56;1,70
+23.09.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;124;1,60
+14.10.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;168;2,10
+30.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;83;1,50
+15.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;52;1,40
+13.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;75;1,10
+08.09.2026;Kantine West;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;37;3,20
+09.09.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;126;1,60
+13.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;23;1,10
+26.11.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;53;1,70
+27.11.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;115;1,40
+29.10.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;48;1,70
+15.09.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;71;1,50
+12.10.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;43;2,60
+30.09.2026;Kantine Ost;Nacht;Käsespätzle ;Vegetarisch;50;1,60
+29.09.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;27;1,50
+09.09.2026;Kantine West;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;107;3,20
+08.10.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;33;3,80
+05.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;103;1,40
+30.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;55;2,10
+02.10.2026;Kantine West;Spät;Linseneintopf;Vegan;48;1,10
+15.09.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;140;1,70
+14.09.2026;Kantine Ost;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;113;2,60
+05.10.2026;Kantine West;Früh;Linseneintopf;Vegan;61;1,10
+27.10.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;77;1,50
+29.10.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;139;1,70
+25.09.2026;Kantine Ost;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;129;2,60
+16.09.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;41;1,60
+06.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;92;1,40
+06.10.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;95;3,80
+11.11.2026;Kantine West;Früh;Kaesespaetzle;Vegetarisch;132;1,60
+24.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;91;1,50
+20.10.2026;Kantine West;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;99;2,60
+15.09.2026;Kantine West;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;105;2,60
+28.10.2026;Kantine West;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;34;2,60
+25.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;24;1,10
+18.09.2026;Kantine West;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;117;3,20
+29.10.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;39;3,20
+19.10.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;31;1,50
+30.09.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;150;1,70
+21.09.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;110;2,10
+24.11.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;106;1,40
+05.10.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;88;3,80
+29.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;62;3,80
+22.10.2026;Kantine West;Spät;currywurst mit pommes;Fleisch;111;2,10
+19.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;52;2,10
+25.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;39;2,60
+09.10.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;39;2,60
+21.10.2026;Kantine Ost;Früh;Linseneintopf;Vegan;77;1,10
+21.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;92;1,40
+13.10.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;129;3,20
+15.10.2026;Kantine Ost;Früh;Kaesespaetzle;Vegetarisch;161;1,60
+26.11.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;39;2,60
+07.09.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;124;1,70
+13.10.2026;Kantine Ost;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;132;3,20
+28.09.2026;Kantine Ost;Spät;Linseneintopf;Vegan;75;1,10
+14.10.2026;Kantine West;Nacht;Spaghetti Bolognese ;Pasta;41;1,70
+10.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;41;2,60
+12.10.2026;Kantine West;Nacht;Käsespätzle ;Vegetarisch;33;1,60
+17.09.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;89;3,80
+13.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;107;2,60
+19.11.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;106;1,40
+30.09.2026;Kantine West;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;112;3,20
+27.10.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;131;1,60
+05.10.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;49;2,10
+28.10.2026;Kantine Ost;Früh;Linseneintopf;Vegan;73;1,10
+12.11.2026;Kantine Ost;Spät;Linseneintopf;Vegan;61;1,10
+23.09.2026;Kantine Ost;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;168;
+28.10.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;49;2,10
+19.11.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;68;2,10
+15.10.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;106;3,20
+25.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;42;1,40
+26.10.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;118;3,20
+16.10.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;101;2,60
+23.10.2026;Kantine Ost;Früh;Linseneintopf;Vegan;74;1,10
+29.09.2026;Kantine West;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;99;2,60
+25.11.2026;Kantine West;Nacht;Kaesespaetzle;Vegetarisch;35;1,60
+30.09.2026;Kantine West;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;84;2,60
+21.09.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;73;2,60
+10.11.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;43;1,60
+30.09.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;65;3,80
+26.10.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;32;3,80
+07.09.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;147;
+19.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;79;
+17.11.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;77;1,50
+23.11.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;111;3,20
+29.10.2026;Kantine Ost;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;37;2,60
+22.09.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;41;1,70
+08.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;101;1,40
+23.09.2026;Kantine West;Nacht;Currywurst m. Pommes;Fleisch;43;2,10
+25.11.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;79;3,80
+25.09.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;110;1,40
+11.09.2026;Kantine West;Spät;Linseneintopf;Vegan;59;1,10
+14.09.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;126;1,40
+07.09.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;144;3,20
+20.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;88;3,80
+11.09.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;120;1,40
+23.10.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;143;3,20
+23.09.2026;Kantine West;Spät;Linseneintopf;Vegan;49;1,10
+01.10.2026;Kantine Ost;Spät;Spaghetti Bolognese ;Pasta;120;1,70
+27.10.2026;Kantine West;Früh;Käsespätzle ;Vegetarisch;94;1,60
+21.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;92;1,50
+05.11.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;105;1,40
+07.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;78;1,50
+09.09.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;28;3,80
+16.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;59;
+20.10.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;108;1,60
+26.10.2026;Kantine West;Spät;currywurst mit pommes;Fleisch;107;2,10
+22.09.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;79;2,60
+14.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;64;1,50
+22.09.2026;Kantine Ost;Früh;Linseneintopf;Vegan;64;
+20.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;88;2,60
+26.11.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;29;3,80
+22.09.2026;Kantine Ost;Früh;Spaghetti Bolognese ;Pasta;166;1,70
+09.09.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;108;1,40
+06.11.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;26;3,80
+22.10.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;28;1,50
+11.09.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;147;1,70
+16.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;74;1,50
+17.09.2026;Kantine Ost;Früh;Linseneintopf;Vegan;65;1,10
+30.09.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;142;2,10
+24.09.2026;Kantine Ost;Früh;currywurst mit pommes;Fleisch;155;2,10
+30.10.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;120;3,20
+02.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;82;1,50
+19.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;99;1,40
+26.10.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;71;3,80
+19.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;103;1,40
+07.09.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;20;1,10
+13.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;66;2,10
+11.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;86;3,80
+19.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;121;1,40
+23.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;66;1,50
+17.09.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;25;1,50
+26.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;102;1,40
+08.09.2026;Kantine Ost;Spät;Currywurst m. Pommes;Fleisch;129;2,10
+14.10.2026;Kantine Ost;Nacht;Spaghetti Bolognese ;Pasta;66;1,70
+10.09.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;44;1,60
+13.11.2026;Kantine West;Früh;Currywurst m. Pommes;Fleisch;120;2,10
+29.09.2026;Kantine West;Spät;Linseneintopf;Vegan;58;1,10
+05.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;116;1,40
+15.09.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;135;2,10
+23.10.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;33;1,50
+06.11.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;52;1,70
+09.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;98;1,40
+24.11.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;92;1,60
+07.09.2026;Kantine West;Spät;Linseneintopf;Vegan;50;1,10
+30.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;41;1,40
+20.10.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;31;2,60
+11.11.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;106;2,60
+27.11.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;150;
+12.10.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;107;3,20
+09.10.2026;Kantine West;Früh;Linseneintopf;Vegan;59;1,10
+05.11.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;138;1,70
+05.10.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;121;2,10
+16.10.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;45;1,60
+16.09.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;119;2,60
+16.11.2026;Kantine West;Früh;Spaghetti bolognese;Pasta;126;1,70
+12.11.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;119;3,20
+05.11.2026;Kantine West;Früh;Spaghetti bolognese;Pasta;132;1,70
+02.11.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;112;1,40
+16.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;101;1,40
+22.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;95;3,80
+29.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;34;1,40
+06.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;152;1,40
+02.10.2026;Kantine Ost;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;96;2,60
+21.09.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;24;1,10
+10.09.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;109;1,60
+22.09.2026;Kantine West;Spät;Currywurst m. Pommes;Fleisch;114;2,10
+27.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;35;1,40
+29.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;94;1,40
+30.09.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;112;3,20
+26.11.2026;Kantine Ost;Früh;Currywurst m. Pommes;Fleisch;190;2,10
+23.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;34;1,40
+16.10.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;37;2,60
+26.10.2026;Kantine West;Spät;currywurst mit pommes;Fleisch;107;2,10
+12.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;89;1,50
+27.11.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;146;2,10
+16.09.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;29;1,50
+20.11.2026;Kantine West;Früh;currywurst mit pommes;Fleisch;178;2,10
+01.10.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;116;1,60
+11.09.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;98;3,80
+09.09.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;104;3,80
+22.09.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;118;2,60
+02.11.2026;Kantine West;Spät;Kaesespaetzle;Vegetarisch;92;1,60
+23.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;23;1,10
+03.11.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;133;1,60
+08.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;25;1,10
+23.11.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;45;1,40
+16.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;43;1,40
+11.09.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;168;1,70
+13.10.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;91;1,60
+22.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;34;1,40
+21.09.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;71;3,80
+24.11.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;128;2,10
+13.11.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;45;1,40
+13.11.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;85;2,60
+22.10.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;144;3,20
+04.11.2026;Kantine West;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;117;2,60
+19.11.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;104;1,60
+13.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;90;3,80
+21.09.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;47;3,20
+08.10.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;59;3,20
+10.09.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;45;3,20
+19.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;102;1,40
+15.09.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;159;2,10
+06.10.2026;Kantine West;Spät;Linseneintopf;Vegan;58;1,10
+07.09.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;115;1,40
+27.10.2026;Kantine Ost;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;116;2,60
+07.09.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;60;
+09.09.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;93;1,60
+08.09.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;103;1,60
+06.11.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;143;2,10
+17.11.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;99;1,60
+25.11.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;145;2,10
+02.11.2026;Kantine West;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;95;2,60
+05.11.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;49;1,70
+17.09.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;111;1,50
+17.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;35;1,40
+02.11.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;57;2,10
+01.10.2026;Kantine West;Früh;Linseneintopf;Vegan;55;1,10
+24.09.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;138;2,10
+13.11.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;87;2,60
+17.09.2026;Kantine Ost;Spät;Linseneintopf;Vegan;73;1,10
+18.09.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;24;3,80
+21.09.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;121;3,20
+19.10.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;149;2,10
+14.10.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;109;2,10
+05.11.2026;Kantine West;Nacht;Spaghetti bolognese;Pasta;52;1,70
+09.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;42;1,40
+27.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;72;3,80
+03.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;25;1,10
+10.11.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;31;1,50
+18.11.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;169;2,10
+14.09.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;131;3,20
+07.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;74;1,50
+10.09.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;98;2,60
+07.10.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;31;1,60
+13.11.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;106;1,70
+02.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;81;3,80
+23.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;42;1,40
+18.09.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;118;3,20
+09.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;96;2,60
+08.09.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;25;1,50
+10.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;84;1,50
+05.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;109;2,60
+23.10.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;86;3,80
+08.10.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;92;1,50
+18.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;82;1,50
+30.09.2026;Kantine Ost;Früh;Linseneintopf;Vegan;58;1,10
+16.10.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;111;3,20
+22.10.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;182;2,10
+30.10.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;36;2,60
+19.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;98;3,80
+09.09.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;51;1,60
+30.10.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;40;
+08.09.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;112;1,60
+10.09.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;29;3,80
+06.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;79;1,50
+12.10.2026;Kantine West;Früh;Linseneintopf;Vegan;66;1,10
+10.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;73;1,50
+11.11.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;36;1,40
+15.09.2026;Kantine West;Spät;Spaghetti Bolognese ;Pasta;109;1,70
+07.10.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;124;
+19.11.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;78;3,80
+23.11.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;48;3,20
+21.09.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;56;2,10
+18.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;115;2,60
+11.09.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;90;1,40
+19.10.2026;Kantine West;Spät;Currywurst m. Pommes;Fleisch;124;2,10
+28.09.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;95;3,80
+12.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;61;3,80
+12.10.2026;Kantine Ost;Spät;Kaesespaetzle;Vegetarisch;123;1,60
+23.11.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;103;1,60
+25.11.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;90;1,50
+15.09.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;31;2,60
+02.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;64;3,80
+18.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;66;
+18.09.2026;Kantine West;Früh;Linseneintopf;Vegan;54;1,10
+07.10.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;52;3,20
+27.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;42;1,40
+07.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;22;1,10
+09.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;65;3,80
+20.11.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;99;2,60
+08.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;78;1,50
+05.11.2026;Kantine West;Spät;Linseneintopf;Vegan;47;1,10
+17.11.2026;Kantine Ost;Spät;Currywurst m. Pommes;Fleisch;119;2,10
+06.10.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;48;1,70
+09.09.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;123;2,10
+04.11.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;179;1,70
+29.09.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;122;1,60
+12.11.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;141;2,10
+10.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;24;1,10
+16.09.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;90;1,40
+02.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;42;1,40
+13.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;89;1,40
+22.10.2026;Kantine Ost;Früh;Linseneintopf;Vegan;67;1,10
+07.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;41;1,40
+18.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;37;1,40
+18.11.2026;Kantine West;Nacht;Käsespätzle ;Vegetarisch;43;1,60
+02.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;50;1,40
+28.09.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;93;1,60
+16.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;36;2,60
+16.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;93;1,40
+27.10.2026;Kantine West;Nacht;Spaghetti Bolognese ;Pasta;48;1,70
+05.10.2026;Kantine Ost;Spät;Linseneintopf;Vegan;64;1,10
+11.09.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;35;2,60
+04.11.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;58;2,10
+15.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;65;1,50
+23.10.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;40;3,20
+25.09.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;88;1,50
+03.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;107;1,40
+27.10.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;29;1,50
+15.10.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;44;1,70
+12.10.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;138;1,70
+12.10.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;120;1,60
+19.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;96;1,50
+01.10.2026;Kantine West;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;119;3,20
+25.11.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;145;1,60
+29.09.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;44;1,70
+11.11.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;38;
+25.11.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;148;1,70
+30.09.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;123;1,70
+23.10.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;48;1,60
+27.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;103;1,40
+10.09.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;163;2,10
+10.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;49;1,40
+12.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;101;1,40
+22.09.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;93;2,60
+27.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;85;
+10.09.2026;Kantine West;Früh;Käsespätzle ;Vegetarisch;104;1,60
+14.10.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;108;3,20
+22.10.2026;Kantine West;Nacht;Linseneintopf;Vegan;24;1,10
+26.10.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;134;1,70
+27.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;88;1,40
+02.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;74;3,80
+07.09.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;41;1,70
+16.10.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;100;1,40
+28.10.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;97;1,60
+12.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;27;1,10
+10.11.2026;Kantine West;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;95;2,60
+22.10.2026;Kantine Ost;Spät;Kaesespaetzle;Vegetarisch;113;1,60
+06.11.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;50;1,60
+12.10.2026;Kantine West;Spät;Käsespätzle ;Vegetarisch;93;1,60
+09.09.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;131;3,20
+13.10.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;84;1,50
+26.10.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;151;1,60
+21.09.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;102;1,70
+23.11.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;155;
+15.10.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;120;1,70
+21.09.2026;Kantine Ost;Spät;Kaesespaetzle;Vegetarisch;106;1,60
+25.11.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;110;2,60
+12.11.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;120;1,60
+07.10.2026;Kantine West;Nacht;Currywurst m. Pommes;Fleisch;44;2,10
+13.11.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;46;2,60
+02.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;68;1,50
+06.10.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;131;1,70
+23.11.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;26;3,80
+18.11.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;122;1,40
+18.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;80;1,50
+20.10.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;139;2,10
+15.10.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;101;3,20
+07.09.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;120;1,40
+24.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;23;1,10
+02.10.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;53;1,60
+18.11.2026;Kantine West;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;119;3,20
+02.10.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;122;1,70
+23.11.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;114;2,60
+28.09.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;39;3,20
+09.11.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;108;3,20
+17.09.2026;Kantine West;Spät;Linseneintopf;Vegan;70;1,10
+29.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;53;2,60
+12.11.2026;Kantine West;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;37;2,60
+05.11.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;130;1,40
+09.09.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;100;1,70
+07.10.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;146;1,70
+13.11.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;103;3,20
+30.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;23;3,80
+08.09.2026;Kantine West;Spät;Linseneintopf;Vegan;53;1,10
+30.10.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;152;2,10
+16.11.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;41;1,60
+24.09.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;43;
+14.10.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;57;1,50
+09.10.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;48;3,20
+25.11.2026;Kantine Ost;Spät;Linseneintopf;Vegan;68;1,10
+08.10.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;126;2,60
+15.10.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;127;2,10
+29.09.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;29;1,10
+07.10.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;28;2,60
+06.11.2026;Kantine West;Spät;Kaesespaetzle;Vegetarisch;102;1,60
+12.11.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;59;1,70
+06.10.2026;Kantine Ost;Früh;Linseneintopf;Vegan;84;1,10
+21.09.2026;Kantine Ost;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;108;3,20
+28.09.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;170;3,20
+09.10.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;121;2,60
+13.10.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;45;1,70
+02.10.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;89;1,50
+25.11.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;27;1,50
+19.10.2026;Kantine West;Nacht;Linseneintopf;Vegan;23;1,10
+09.11.2026;Kantine Ost;Spät;Linseneintopf;Vegan;72;1,10
+16.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;64;1,50
+18.11.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;54;1,70
+19.11.2026;Kantine West;Früh;Linseneintopf;Vegan;63;1,10
+25.09.2026;Kantine West;Spät;Linseneintopf;Vegan;51;1,10
+30.10.2026;Kantine Ost;Spät;Currywurst m. Pommes;Fleisch;146;2,10
+02.11.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;37;2,60
+09.09.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;133;1,40
+14.09.2026;Kantine Ost;Spät;Linseneintopf;Vegan;66;1,10
+08.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;28;3,80
+15.10.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;41;1,50
+23.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;33;1,40
+24.11.2026;Kantine Ost;Spät;currywurst mit pommes;Fleisch;164;2,10
+03.11.2026;Kantine West;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;132;3,20
+26.11.2026;Kantine Ost;Spät;Spaghetti bolognese;Pasta;119;1,70
+01.10.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;104;1,60
+04.11.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;89;3,80
+16.09.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;129;1,70
+11.09.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;51;3,20
+03.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;99;1,50
+28.09.2026;Kantine Ost;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;126;2,60
+11.09.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;28;1,50
+29.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;82;3,80
+10.09.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;120;1,40
+15.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;26;1,10
+20.11.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;126;1,70
+04.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;89;1,40
+21.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;82;1,40
+26.11.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;109;1,70
+22.09.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;102;1,70
+09.09.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;43;2,60
+14.09.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;164;3,20
+29.09.2026;Kantine West;Früh;currywurst mit pommes;Fleisch;144;2,10
+27.11.2026;Kantine Ost;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;118;3,20
+04.11.2026;Kantine Ost;Spät;Linseneintopf;Vegan;69;1,10
+30.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;107;2,60
+16.11.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;138;2,10
+01.10.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;152;1,70
+18.09.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;59;1,70
+09.09.2026;Kantine West;Spät;Currywurst m. Pommes;Fleisch;116;2,10
+05.10.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;169;2,10
+09.10.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;120;2,10
+30.09.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;95;2,60
+18.11.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;37;2,60
+15.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;140;1,40
+03.11.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;48;1,70
+16.09.2026;Kantine Ost;Spät;Käsespätzle;Vegetarisch;101;
+24.09.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;43;1,70
+16.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;48;1,40
+17.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;70;1,10
+23.09.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;119;2,10
+30.09.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;121;1,70
+25.09.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;102;2,60
+23.09.2026;Kantine Ost;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;49;3,20
+13.10.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;53;1,60
+09.11.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;47;1,60
+06.10.2026;Kantine Ost;Nacht;Hähnchengeschnetzeltes mit Reis;Fleisch;36;2,60
+10.09.2026;Kantine West;Spät;Linseneintopf;Vegan;54;1,10
+05.10.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;43;2,60
+12.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;36;1,50
+23.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;83;3,80
+01.10.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;72;1,50
+09.10.2026;Kantine Ost;Früh;Linseneintopf;Vegan;61;1,10
+29.10.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;95;1,50
+22.10.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;121;
+06.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;74;3,80
+19.11.2026;Kantine West;Spät;Linseneintopf;Vegan;52;1,10
+27.10.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;122;2,10
+02.11.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;25;3,80
+11.09.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;123;2,10
+25.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;34;1,50
+29.10.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;179;2,10
+05.11.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;110;3,20
+01.10.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;32;1,50
+28.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;45;1,40
+26.11.2026;Kantine West;Früh;Wiener Schnitzel m. Kartoffelsalat;Fleisch;100;3,20
+19.10.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;65;1,50
+18.09.2026;Kantine Ost;Früh;Käsespätzle ;Vegetarisch;109;1,60
+13.11.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;119;3,20
+11.11.2026;Kantine West;Spät;Spaghetti bolognese;Pasta;125;1,70
+26.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;85;1,40
+28.09.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;24;3,80
+27.10.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;118;1,70
+20.10.2026;Kantine West;Nacht;Spaghetti Bolognese ;Pasta;41;1,70
+18.09.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;98;2,60
+09.11.2026;Kantine Ost;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;123;
+02.11.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;41;1,40
+05.10.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;166;2,10
+09.09.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;31;1,50
+14.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;110;1,40
+19.10.2026;Kantine Ost;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;106;2,60
+28.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;73;1,50
+17.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;21;1,10
+07.09.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;84;1,50
+24.09.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;83;1,50
+26.11.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;128;1,40
+30.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;92;1,40
+24.11.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;32;1,60
+05.10.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;22;3,80
+03.11.2026;Kantine West;Früh;Linseneintopf;Vegan;58;1,10
+12.10.2026;Kantine West;Spät;Spaghetti Bolognese;Pasta;110;1,70
+14.09.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;94;1,40
+20.10.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;129;
+24.09.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;131;3,20
+17.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;34;1,50
+19.11.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;50;3,20
+23.09.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;41;1,70
+19.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;92;1,40
+16.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;112;2,60
+29.10.2026;Kantine West;Nacht;Käsespätzle ;Vegetarisch;36;1,60
+29.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;118;1,40
+30.09.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;162;2,10
+10.11.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;177;1,70
+17.09.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;49;2,10
+21.09.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;147;2,10
+25.09.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;90;1,50
+16.11.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;127;1,40
+11.11.2026;Kantine Ost;Nacht;Spaghetti Bolognese;Pasta;61;1,70
+23.09.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;114;
+12.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;25;1,10
+23.11.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;46;3,20
+19.10.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;126;1,70
+30.09.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;105;1,40
+24.09.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;71;3,80
+17.11.2026;Kantine Ost;Spät;Spaghetti bolognese;Pasta;117;1,70
+26.10.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;80;2,60
+10.11.2026;Kantine Ost;Spät;Spaghetti bolognese;Pasta;142;1,70
+08.09.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;150;1,60
+15.09.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;40;2,60
+17.09.2026;Kantine Ost;Früh;Currywurst mit Pommes;Fleisch;188;2,10
+09.11.2026;Kantine Ost;Früh;Käsespätzle ;Vegetarisch;157;1,60
+05.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;52;1,40
+21.09.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;129;1,70
+16.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;82;1,50
+24.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;110;1,40
+09.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;101;1,40
+05.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;21;1,10
+10.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;22;1,10
+13.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;88;1,50
+05.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;21;1,10
+15.09.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;141;3,20
+23.10.2026;Kantine Ost;Spät;Linseneintopf;Vegan;67;1,10
+21.10.2026;Kantine West;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;78;2,60
+09.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;89;1,40
+25.09.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;148;3,20
+30.09.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;47;3,20
+05.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;93;1,50
+25.11.2026;Kantine Ost;Nacht;Spaghetti Bolognese ;Pasta;56;1,70
+14.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;32;1,40
+24.11.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;39;3,20
+22.10.2026;Kantine West;Spät;Käsespätzle;Vegetarisch;95;1,60
+30.10.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;75;1,50
+21.09.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;29;1,50
+15.10.2026;Kantine Ost;Früh;Linseneintopf;Vegan;79;1,10
+05.10.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;58;3,80
+16.09.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;71;3,80
+29.09.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;59;1,60
+19.11.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;169;1,70
+09.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;61;2,10
+08.09.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;152;1,70
+06.10.2026;Kantine Ost;Nacht;Käsespätzle ;Vegetarisch;39;1,60
+07.10.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;151;1,70
+09.10.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;112;2,60
+19.11.2026;Kantine Ost;Früh;Linseneintopf;Vegan;75;1,10
+17.11.2026;Kantine West;Nacht;Kaesespaetzle;Vegetarisch;36;1,60
+20.11.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;121;3,20
+12.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;90;1,50
+28.09.2026;Kantine Ost;Früh;Linseneintopf;Vegan;71;1,10
+11.09.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;84;3,80
+16.11.2026;Kantine West;Früh;Linseneintopf;Vegan;47;1,10
+18.11.2026;Kantine West;Spät;Linseneintopf;Vegan;62;1,10
+23.10.2026;Kantine West;Spät;Spaghetti bolognese;Pasta;142;1,70
+24.11.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;40;1,70
+05.10.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;25;1,10
+27.10.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;104;3,20
+06.11.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;106;1,40
+17.11.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;126;3,20
+06.11.2026;Kantine West;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;117;3,20
+18.11.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;75;3,80
+23.10.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;123;2,60
+12.10.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;79;
+14.09.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;131;1,60
+26.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;93;1,50
+25.09.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;33;1,50
+28.10.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;61;3,80
+02.10.2026;Kantine West;Früh;Linseneintopf;Vegan;55;1,10
+27.11.2026;Kantine West;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;84;3,20
+22.09.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;26;1,50
+18.09.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;124;3,20
+17.11.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;35;1,40
+27.10.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;42;1,60
+17.09.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;85;3,80
+09.10.2026;Kantine Ost;Früh;Spaghetti Bolognese;Pasta;155;1,70
+12.11.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;49;1,40
+07.10.2026;Kantine Ost;Nacht;Currywurst m. Pommes;Fleisch;56;2,10
+15.10.2026;Kantine Ost;Spät;Linseneintopf;Vegan;52;1,10
+09.11.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;113;3,20
+19.11.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;31;
+20.10.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;78;3,80
+04.11.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;26;1,50
+10.09.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;128;1,60
+09.11.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;135;2,10
+23.10.2026;Kantine West;Früh;Käsespätzle;Vegetarisch;121;1,60
+03.11.2026;Kantine Ost;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;160;3,20
+14.09.2026;Kantine West;Früh;Currywurst m. Pommes;Fleisch;151;2,10
+25.09.2026;Kantine Ost;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;55;3,20
+09.10.2026;Kantine Ost;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;113;3,20
+23.10.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;50;3,20
+26.10.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;64;2,10
+24.09.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;51;3,20
+24.09.2026;Kantine West;Früh;Hähnchen-Geschnetzeltes mit Reis;Fleisch;80;2,60
+21.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;157;1,40
+03.11.2026;Kantine West;Nacht;Linseneintopf;Vegan;21;1,10
+12.10.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;82;3,80
+08.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;43;1,40
+20.11.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;103;
+17.11.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;44;1,70
+27.11.2026;Kantine Ost;Früh;Hähnchengeschnetzeltes mit Reis;Fleisch;117;2,60
+30.10.2026;Kantine West;Spät;Hähnchengeschnetzeltes mit Reis;Fleisch;89;
+19.11.2026;Kantine West;Spät;Currywurst mit Pommes;Fleisch;146;2,10
+07.09.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;120;2,10
+16.09.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;101;1,40
+07.10.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;129;3,20
+10.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;108;3,80
+20.11.2026;Kantine Ost;Früh;Käsespätzle;Vegetarisch;140;1,60
+28.09.2026;Kantine West;Spät;Spaghetti Bolognese ;Pasta;102;1,70
+04.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;28;3,80
+08.10.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;107;1,50
+08.09.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;32;1,50
+14.09.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;23;1,10
+30.09.2026;Kantine West;Nacht;Spaghetti Bolognese;Pasta;37;1,70
+16.11.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;53;2,10
+29.10.2026;Kantine West;Früh;Linseneintopf;Vegan;54;1,10
+28.10.2026;Kantine West;Nacht;Linseneintopf;Vegan;20;1,10
+27.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;36;3,80
+22.09.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;36;1,40
+07.10.2026;Kantine West;Spät;Linseneintopf;Vegan;53;1,10
+01.10.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;99;1,40
+24.11.2026;Kantine West;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;31;2,60
+18.09.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;67;3,80
+12.10.2026;Kantine Ost;Spät;Spaghetti Bolognese;Pasta;135;1,70
+29.09.2026;Kantine West;Früh;Kaesespaetzle;Vegetarisch;109;1,60
+20.11.2026;Kantine Ost;Nacht;Linseneintopf;Vegan;28;1,10
+11.11.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;24;3,80
+23.11.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;28;1,50
+22.10.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;58;1,50
+17.11.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;82;1,40
+29.10.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;36;1,40
+09.09.2026;Kantine Ost;Spät;Lachsfilet mit Dillsoße;Fisch;78;3,80
+13.10.2026;Kantine Ost;Früh;Pizza Margherita;Vegetarisch;110;1,40
+12.10.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;53;1,60
+02.10.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;140;1,70
+28.09.2026;Kantine West;Früh;Linseneintopf;Vegan;63;1,10
+23.09.2026;Kantine West;Nacht;Lachsfilet mit Dillsoße;Fisch;21;3,80
+24.09.2026;Kantine West;Nacht;Currywurst mit Pommes;Fleisch;44;2,10
+04.11.2026;Kantine Ost;Nacht;Hähnchen-Geschnetzeltes mit Reis;Fleisch;39;2,60
+28.09.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;39;3,20
+06.10.2026;Kantine Ost;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;46;3,20
+20.11.2026;Kantine Ost;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;62;3,20
+03.11.2026;Kantine West;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;116;3,20
+27.10.2026;Kantine Ost;Spät;Currywurst mit Pommes;Fleisch;124;2,10
+15.10.2026;Kantine West;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;36;3,20
+19.11.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;70;1,50
+05.10.2026;Kantine Ost;Früh;Linseneintopf;Vegan;70;1,10
+15.10.2026;Kantine West;Nacht;Käsespätzle;Vegetarisch;34;1,60
+20.11.2026;Kantine West;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;39;3,20
+06.11.2026;Kantine Ost;Spät;Gemüsecurry mit Reis;Vegan;75;1,50
+21.09.2026;Kantine Ost;Nacht;Käsespätzle;Vegetarisch;43;1,60
+30.10.2026;Kantine Ost;Spät;Pizza Margherita;Vegetarisch;109;1,40
+17.11.2026;Kantine Ost;Früh;Lachsfilet mit Dillsoße;Fisch;97;3,80
+20.11.2026;Kantine Ost;Nacht;Gemüsecurry mit Reis;Vegan;42;1,50
+19.10.2026;Kantine West;Nacht;Gemüsecurry mit Reis;Vegan;36;1,50
+09.09.2026;Kantine West;Früh;Gemüsecurry mit Reis;Vegan;74;1,50
+06.11.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;138;3,20
+10.11.2026;Kantine Ost;Spät;Hähnchen-Geschnetzeltes mit Reis;Fleisch;114;2,60
+26.11.2026;Kantine West;Früh;Currywurst mit Pommes;Fleisch;119;2,10
+18.09.2026;Kantine West;Spät;Gemüsecurry mit Reis;Vegan;81;1,50
+06.11.2026;Kantine West;Spät;Lachsfilet mit Dillsoße;Fisch;66;3,80
+12.10.2026;Kantine Ost;Nacht;Pizza Margherita;Vegetarisch;49;1,40
+29.09.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;126;3,20
+08.09.2026;Kantine West;Nacht;Pizza Margherita;Vegetarisch;32;1,40
+12.11.2026;Kantine West;Früh;Lachsfilet mit Dillsoße;Fisch;78;3,80
+20.11.2026;Kantine West;Spät;Wiener Schnitzel mit Kartoffelsalat;Fleisch;112;3,20
+27.11.2026;Kantine West;Spät;Spaghetti bolognese;Pasta;94;1,70
+14.09.2026;Kantine Ost;Früh;Gemüsecurry mit Reis;Vegan;96;1,50
+14.09.2026;Kantine West;Früh;Spaghetti Bolognese;Pasta;132;1,70
+30.10.2026;Kantine Ost;Nacht;Wiener Schnitzel mit Kartoffelsalat;Fleisch;42;3,20
+22.09.2026;Kantine Ost;Spät;Linseneintopf;Vegan;55;1,10
+11.11.2026;Kantine Ost;Nacht;Lachsfilet mit Dillsoße;Fisch;34;3,80
+12.11.2026;Kantine West;Früh;Pizza Margherita;Vegetarisch;105;
+11.09.2026;Kantine West;Nacht;Wiener Schnitzel m. Kartoffelsalat;Fleisch;46;3,20
+09.10.2026;Kantine Ost;Früh;Wiener Schnitzel mit Kartoffelsalat;Fleisch;137;3,20
+17.09.2026;Kantine West;Spät;Pizza Margherita;Vegetarisch;115;1,40
+17.09.2026;Kantine Ost;Nacht;Currywurst mit Pommes;Fleisch;57;2,10
+04.11.2026;Kantine West;Spät;Wiener Schnitzel m. Kartoffelsalat;Fleisch;91;3,20
+03.11.2026;Kantine West;Spät;Linseneintopf;Vegan;54;1,10
